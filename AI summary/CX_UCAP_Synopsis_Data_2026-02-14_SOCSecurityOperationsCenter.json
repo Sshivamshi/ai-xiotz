@@ -1,0 +1,14 @@
+{
+  "OL01LTL-GNR0009.onextel.com": {
+    "key_findings": "- 33 critical alerts (host block/unblock) within ~15 minutes\\n- Repeated blocking by both firewall-drop and host\u2011deny rules\\n- Frequent unblock actions indicating possible remediation loops or false positives",
+    "alerts_summary": "This host generated a large volume of critical alerts, all tied to automated UCAP SOAR actions that repeatedly blocked the host via firewall\u2011drop and host\u2011deny policies and then unblocked it shortly thereafter. The rapid succession of block and unblock events suggests the host may be incorrectly classified as malicious or is experiencing intermittent connectivity issues that trigger the SOAR response.",
+    "recommendation": "Review the UCAP SOAR rule set and the criteria that trigger block actions for this host. Verify whether the traffic being blocked is legitimate and adjust whitelisting or rule thresholds accordingly. Correlate with network logs to identify the underlying cause of the repeated blocks and ensure the host is not being targeted by a scanning or abuse pattern. Consider temporarily disabling automated unblocks until the root cause is resolved.",
+    "risk_score": "High"
+  },
+  "OL01LTL-GNR0391.onextel.com": {
+    "key_findings": "- 40 critical alerts (block/unblock) within ~15 minutes\\n- Multiple block actions by firewall\u2011drop and host\u2011deny policies\\n- Detection of an unsigned kernel module load (MITRE T1547.006) indicating possible persistence/privilege escalation attempt",
+    "alerts_summary": "The second host produced a similarly high number of critical alerts, dominated by UCAP SOAR block/unblock events. In addition, the host triggered two alerts for loading an unsigned kernel module, which maps to persistence and privilege escalation techniques under MITRE ATT&CK. The combination of aggressive blocking and a suspicious kernel module suggests a potentially compromised system.",
+    "recommendation": "Immediately audit the loaded kernel module for legitimacy and verify its source and integrity. Conduct a full host investigation, including malware scanning and integrity checks of critical system files. Review the SOAR blocking logic to ensure it aligns with legitimate behavior, and adjust thresholds or add proper exclusions to prevent unnecessary blocks. If the unsigned module is malicious, isolate the host, remediate, and reset credentials.",
+    "risk_score": "High"
+  }
+}

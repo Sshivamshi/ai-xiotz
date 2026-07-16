@@ -1,0 +1,50 @@
+{
+  "HQ-CT-FS-01": {
+    "key_findings": "- 27 alerts of Multiple Windows Logon Failures (MITRE T1110) spanning the entire day\n- Events occurred continuously from 00:10 to 11:31 UTC\n- All alerts are classified as Critical (level 15)",
+    "alerts_summary": "The file server HQ-CT-FS-01 generated a large volume of critical alerts for repeated Windows logon failures. Each alert maps to the Credential Access technique (T1110), indicating a sustained brute\u2011force or password\u2011spraying attempt against accounts on this host throughout the day.",
+    "recommendation": "Implement strict account lockout policies and enforce multi\u2011factor authentication for all privileged accounts. Review source IPs for the failed attempts and block suspicious addresses. Examine successful login logs for signs of compromise and ensure the latest security patches are applied.",
+    "risk_score": "High"
+  },
+  "HQ-AD-01": {
+    "key_findings": "- 12 critical account\u2011management alerts (user account disabled/enabled, changed, and computer account added/changed/deleted)\n- Activities span two days and involve MITRE techniques T1098, T1136, and T1531\n- Mix of persistence\u2011related and impact\u2011related actions",
+    "alerts_summary": "The domain controller HQ-AD-01 showed a series of account\u2011related events, including user accounts being disabled and re\u2011enabled, modifications to user accounts, and creation or alteration of computer accounts. These actions map to Persistence and Impact tactics, suggesting possible abuse of privileged credentials or unauthorized changes to the AD environment.",
+    "recommendation": "Audit the changed and disabled accounts to confirm they are legitimate administrative actions. Rotate passwords for affected accounts, enforce least\u2011privilege principles, and enable monitoring/auditing of AD account changes. Consider implementing privileged access management (PAM) solutions.",
+    "risk_score": "Medium"
+  },
+  "HQLPTMB034": {
+    "key_findings": "- 4 alerts of user account state changes (enabled, disabled, changed) on a single host",
+    "alerts_summary": "The workstation HQLPTMB034 experienced rapid toggling of a user account, with the account being disabled, then enabled, and modified within a few minutes. This pattern can indicate an attacker probing account status or testing credentials.",
+    "recommendation": "Verify that the account modifications were performed by authorized personnel. If not, revert the changes, enforce MFA for interactive logons, and restrict local admin privileges on the workstation.",
+    "risk_score": "Low"
+  },
+  "HQLPTAC035": {
+    "key_findings": "- 4 alerts covering user account enablement, disablement, and modification on a single host",
+    "alerts_summary": "Several account\u2011related events were recorded on HQLPTAC035, showing a user account being disabled, then enabled and altered shortly thereafter. Such rapid changes may be indicative of malicious activity or misconfiguration.",
+    "recommendation": "Confirm the legitimacy of the account changes with the system owner. Apply change\u2011control procedures for account management and enable logging of privileged actions on the host.",
+    "risk_score": "Low"
+  },
+  "HQLPTMB056": {
+    "key_findings": "- 4 critical alerts for user account lifecycle actions (enabled, disabled, changed) on the host",
+    "alerts_summary": "HQLPTMB056 recorded a sequence of account enable, disable, and modification events within a short time window, pointing to possible unauthorized manipulation of credentials.",
+    "recommendation": "Cross\u2011check the affected accounts against IT ticketing systems to ensure they were intended. Enforce MFA and review group policy settings for account lockout on this machine.",
+    "risk_score": "Low"
+  },
+  "HQLPTIT009": {
+    "key_findings": "- 4 alerts showing user account disabled and subsequently enabled on the host",
+    "alerts_summary": "The host HQLPTIT009 exhibited a user account being disabled and later re\u2011enabled, a pattern often used by threat actors to hide traces or test account validity.",
+    "recommendation": "Validate the purpose of the account changes. If unauthorized, disable the account permanently, investigate for lateral movement, and tighten account management policies.",
+    "risk_score": "Low"
+  },
+  "HQLPTTC093": {
+    "key_findings": "- 6 alerts of user account creation, enablement, disablement, and modification on the host",
+    "alerts_summary": "Multiple account\u2011related events were logged on HQLPTTC093, including both enabling and disabling of a user account as well as changes to its properties. These actions align with the Persistence tactic (T1098).",
+    "recommendation": "Audit the account lifecycle events, ensure any newly created or enabled accounts are justified, and enforce MFA. Consider restricting local admin rights and adding alerts for future account state changes.",
+    "risk_score": "Medium"
+  },
+  "HQ-TFSDB": {
+    "key_findings": "- 8 alerts of Multiple Windows Logon Failures (MITRE T1110) over two days\n- Events occurred at various times, including early morning and evening periods",
+    "alerts_summary": "The database server HQ-TFSDB reported several critical logon\u2011failure alerts, each tied to the Credential Access technique. Although fewer than on HQ-CT-FS-01, the repeated failures suggest an ongoing attempt to guess credentials against the server.",
+    "recommendation": "Apply account lockout thresholds and enable MFA for database access. Review firewall rules to limit exposure of the SQL service, and monitor for any successful logins from unexpected sources.",
+    "risk_score": "Medium"
+  }
+}

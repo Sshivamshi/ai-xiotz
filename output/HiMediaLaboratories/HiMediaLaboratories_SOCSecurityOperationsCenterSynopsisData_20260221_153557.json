@@ -1,0 +1,20 @@
+{
+  "HQ-CT-APP01-04": {
+    "key_findings": "- ~30 successful RDP logins\n- ~12 failed login attempts\n- Multiple distinct user accounts accessed from various internal IPs",
+    "alerts_summary": "The host reported a high volume of successful Remote Desktop (RDP) connections from many user accounts across the internal network, alongside a series of failed login attempts including both local and domain accounts. Successful connections involved users such as 1200HK004, 1230QA001, and 1190HE012 from IP ranges 192.168.23.x and 192.168.4.x. Failed attempts were observed for accounts like 1200HK006 and administrator@vsphere.local, indicating possible credential misuse or brute\u2011force activity.",
+    "recommendation": "Review the justification for each RDP session, ensure MFA is enforced for remote logins, and restrict RDP access to a limited set of source IPs. Investigate failed login sources and consider locking out accounts after repeated failures. Audit privileged accounts and verify that administrator@vsphere.local credentials have not been compromised.",
+    "risk_score": "High"
+  },
+  "HQ-CT-01": {
+    "key_findings": "- Over 30 failed login attempts across various accounts\n- Failures involve both domain and service accounts (e.g., 1200HK007, 2110WR008, backupadm)\n- Repeated attempts from multiple internal IPs",
+    "alerts_summary": "This host generated numerous authentication failures spanning several days. Events include failed logins for domain accounts such as 1200HK007, service accounts like backupadm, and system accounts (e.g., 1220MKE004). The failures were recorded via Advapi and NtLmSsp processes, indicating possible brute\u2011force or misconfiguration attempts.",
+    "recommendation": "Implement account lockout policies and monitor for repeated failures. Verify that service accounts have correct passwords and limit their network exposure. Consider restricting logon types to required ones only and enforce strong password policies across all accounts.",
+    "risk_score": "Medium"
+  },
+  "HMLTally": {
+    "key_findings": "- 14 failed login attempts (admin and backupadm)\n- All failures are audit failures (T1531 \u2013 Account Access Removal)\n- Attempts originate from internal management IPs",
+    "alerts_summary": "The HMLTally host experienced a series of failed authentication events targeting the local administrator account and a backup administrator account. These failures were logged via Advapi and NtLmSsp processes, indicating possible credential errors or unauthorized access attempts.",
+    "recommendation": "Validate the credentials for the administrator and backupadm accounts, enforce multi\u2011factor authentication where possible, and review why repeated failures occur. Harden the host by disabling unnecessary local accounts and ensuring backup services use strong, rotated passwords.",
+    "risk_score": "Low"
+  }
+}

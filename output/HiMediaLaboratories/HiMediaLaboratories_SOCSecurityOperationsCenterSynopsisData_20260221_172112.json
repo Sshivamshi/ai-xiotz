@@ -1,0 +1,50 @@
+{
+  "HQ-AD-01": {
+    "key_findings": "- 14 total alerts\n- 6 computer account add/change/delete events (T1098/T1136/T1531)\n- 6 user account change events (including enabled/created)\n- 3 user account disabled or deleted events (T1098/T1531)",
+    "alerts_summary": "Over the two\u2011day period the Active Directory server reported a high volume of privileged account activity. Multiple alerts indicate computer accounts being added, changed, or deleted, as well as frequent user account modifications\u2014including enables, disables, creates and changes. The concentration of these events on a single AD controller suggests potential abuse of administrative privileges or an unsanctioned account management operation.",
+    "recommendation": "Immediately audit all listed account modifications to confirm they were authorized. Correlate with change\u2011management logs and verify the identity of the operators. Enforce strict role\u2011based access controls, enable privileged access monitoring, and consider implementing multi\u2011factor authentication for all privileged accounts. If any modifications are unauthorized, revert changes, reset affected credentials, and investigate for lateral movement.",
+    "risk_score": "High"
+  },
+  "HQ-CT-FS-01": {
+    "key_findings": "- ~45 critical alerts (all level\u202f15)\n- Every alert is a \"Multiple Windows Logon Failures\" event (T1110)\n- Failures occur continuously from early morning through late night, with peaks around 05:00\u201107:00 and again at 07:20\u201108:00\n- Indicates a sustained brute\u2011force credential\u2011access attempt against domain accounts",
+    "alerts_summary": "The file server generated an extensive series of credential\u2011access alerts, each representing numerous failed Windows logon attempts. The volume and persistence of these failures across the entire 24\u2011hour window point to an automated brute\u2011force attack, likely targeting service or privileged accounts on the network.",
+    "recommendation": "Review account lockout policies and ensure they are set to trigger after a reasonable number of failures. Deploy or tighten multi\u2011factor authentication for remote and privileged logins. Block or rate\u2011limit offending source IPs if they can be identified, and monitor for any successful logins following the failures. Conduct a threat\u2011hunt for signs of credential stuffing or lateral movement.",
+    "risk_score": "High"
+  },
+  "HQLPTMB034": {
+    "key_findings": "- 4 alerts on a single host\n- User account disabled, then quickly re\u2011enabled and changed within seconds (T1098/T1531)",
+    "alerts_summary": "The workstation logged a rapid sequence of account status changes, including a disable followed by an enable and a change event, all occurring within the same minute. This pattern may indicate either a scripted administrative task or malicious toggling of an account to evade detection.",
+    "recommendation": "Correlate these events with authorized change\u2011management tickets and the identity of the operator. If no legitimate activity is found, disable the affected account, enforce stronger authentication, and audit for any subsequent use. Consider implementing alerts for rapid enable/disable cycles on privileged accounts.",
+    "risk_score": "Medium"
+  },
+  "HQLPTAC035": {
+    "key_findings": "- 4 alerts on a single host\n- Account disabled, then multiple enable and change events recorded within the same minute (T1098/T1531)",
+    "alerts_summary": "The device experienced a burst of account\u2011related activity: an account was disabled and almost immediately re\u2011enabled, with subsequent change events. Such clustered activity is atypical for normal operations and may signal a compromised administrator credential or an automated script.",
+    "recommendation": "Verify whether a scheduled task or admin procedure accounts for these changes. If not, lock the affected account, require password rotation, and enforce MFA for privileged accounts. Enable detailed audit logging for account management actions and alert on rapid state changes.",
+    "risk_score": "Medium"
+  },
+  "HQLPTMB056": {
+    "key_findings": "- 4 alerts on this host\n- Account disabled, then immediately re\u2011enabled and changed (T1098/T1531)",
+    "alerts_summary": "Similar to other workstations, this host logged a quick succession of disable, enable, and change events for a user account. The timing suggests either a scripted administrative routine or possible malicious manipulation.",
+    "recommendation": "Cross\u2011check with privileged\u2011access logs to confirm legitimate activity. If the changes are unauthorized, revert the account state, force a password reset, and investigate for potential credential abuse. Strengthen monitoring for rapid enable/disable sequences on all critical systems.",
+    "risk_score": "Medium"
+  },
+  "HQLPTTC093": {
+    "key_findings": "- 7 alerts on this host\n- Both account enable and disable events recorded at the exact same timestamp, plus a change event (T1098/T1531)",
+    "alerts_summary": "The server logged simultaneous enable/disable actions for a user account, followed by a change event. This contradictory activity is indicative of either a misconfigured automation or an attempt to repeatedly toggle an account\u2019s status to bypass detection mechanisms.",
+    "recommendation": "Identify the process or user responsible for these changes. If the activity is not part of an approved maintenance window, quarantine the account, reset its credentials, and enforce MFA. Implement stricter change\u2011approval workflows for account lifecycle actions.",
+    "risk_score": "Medium"
+  },
+  "HQLPTIT009": {
+    "key_findings": "- 4 alerts on this host\n- Account disabled, then quickly enabled and changed within the same second (T1098/T1531)",
+    "alerts_summary": "A rapid sequence of account status changes occurred, featuring a disable followed by enable and modification events occurring virtually simultaneously. Such behavior often aligns with attempts to momentarily disable an account to reset credentials or evade detection.",
+    "recommendation": "Validate the legitimacy of these modifications against change\u2011management records. If no justification exists, lock the account, enforce a password reset, and enable multi\u2011factor authentication. Add a real\u2011time alert for any enable/disable toggle occurring within a short interval.",
+    "risk_score": "Medium"
+  },
+  "HQ-TFSDB": {
+    "key_findings": "- 7 alerts over two days\n- All alerts are multiple Windows logon failures (T1110)\n- Occur on a database server, indicating possible credential\u2011guessing activity",
+    "alerts_summary": "The TFS database server generated several credential\u2011access alerts, each representing a batch of failed Windows logon attempts. While the volume is lower than on the file server, repeated failures on a critical data store suggest an attacker is targeting service accounts or privileged credentials.",
+    "recommendation": "Review and harden authentication mechanisms for the database server. Enforce account lockout policies, require MFA for privileged DB access, and monitor for any successful logins after these failure bursts. Conduct a focused threat\u2011hunt for signs of lateral movement from the source of the failures.",
+    "risk_score": "Medium"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "company_name": "xIoTz Pvt. Ltd.",
+  "tagline": [
+    "Defending the digital frontier with Unified AI Intelligence.",
+    "Empowering organizations with absolute cyber immunity and real-time threat resilience."
+  ],
+  "columns": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Security Operations Center",
+          "url": "https://xiotz.com/security-operation-center/"
+        },
+        {
+          "label": "Network Operations Center",
+          "url": "https://xiotz.com/network-operation-centre/"
+        },
+        {
+          "label": "Threat Operations Center",
+          "url": "https://xiotz.com/threat-operation-center/"
+        },
+        {
+          "label": "Cloud Security Posture Management",
+          "url": "https://xiotz.com/cloud-security-posture-management/"
+        },
+        {
+          "label": "Regulatory Compliance and Standards",
+          "url": "https://xiotz.com/regulatory-compliance-and-standards/"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About Us",
+          "url": "https://xiotz.com/about-xiotz/"
+        },
+        {
+          "label": "Careers",
+          "url": "https://xiotz.com/careers/"
+        },
+        {
+          "label": "Contact Us",
+          "url": "https://xiotz.com/contact-us/"
+        },
+        {
+          "label": "Blogs",
+          "url": "https://xiotz.com/blogs/"
+        },
+        {
+          "label": "FAQs",
+          "url": "https://xiotz.com/faq/"
+        }
+      ]
+    },
+    {
+      "title": "Connect",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/company/xiotz/"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@xiotz"
+        },
+        {
+          "label": "Twitter",
+          "url": "https://twitter.com/xIoTz_XOC"
+        },
+        {
+          "label": "Website",
+          "url": "https://xiotz.com/"
+        }
+      ]
+    }
+  ],
+  "legal_links": [
+    {
+      "label": "Privacy",
+      "url": "https://xiotz.com/privacy-policy/"
+    },
+    {
+      "label": "Terms",
+      "url": "https://xiotz.com/terms-of-use/"
+    },
+    {
+      "label": "Disclaimer",
+      "url": "https://xiotz.com/ai-usage-disclaimer/"
+    }
+  ],
+  "copyright": "© 2026 xIoTz Private Limited | All rights reserved."
+}

@@ -1,0 +1,38 @@
+{
+  "OL03LTW-GNR0212": {
+    "key_findings": "- Multiple system critical events (Level 16)",
+    "alerts_summary": "The host reported a \"Multiple System critical events\" alert at a high severity level, indicating that several critical system components generated alerts during the same timeframe. This suggests a possible coordinated issue affecting system stability or security.",
+    "recommendation": "Perform an immediate forensic review of system logs (event viewer, syslog, etc.) to identify which subsystems triggered the alerts. Verify the integrity of critical services, apply any pending patches, and if necessary, isolate the host from the network pending further investigation.",
+    "risk_score": "High"
+  },
+  "OL03LTW-GNR0106": {
+    "key_findings": "- User account changed (Level 15)\n- MITRE ATT&CK T1098 (Persistence)",
+    "alerts_summary": "A critical alert indicated that a user account was modified on this host. The change is associated with MITRE technique T1098, which relates to persistence through account manipulation, raising concerns about potential privilege abuse.",
+    "recommendation": "Validate the legitimacy of the account change with the IT/HR team. Review recent authentication logs for the affected account, enforce MFA, and consider resetting credentials. Monitor for any abnormal activity linked to the modified account.",
+    "risk_score": "Medium"
+  },
+  "OL04LTL-GNR0465.onextel.com.onextel.com": {
+    "key_findings": "- Possible kernel level rootkit detected (Level 16)\n- MITRE ATT&CK T1014 (Defense Evasion)",
+    "alerts_summary": "The host generated a high\u2011severity alert for a possible kernel\u2011level rootkit, mapped to MITRE technique T1014. Kernel\u2011level rootkits can hide malicious activity from conventional security tools and provide deep system control to an attacker.",
+    "recommendation": "Isolate the host from the network immediately. Conduct a full offline forensic analysis, including memory dump and rootkit scanning with specialized tools. Reinstall the operating system from trusted media and review patch levels before reconnecting.",
+    "risk_score": "High"
+  },
+  "OL01LTW-GNR0487": {
+    "key_findings": "- Windows malware detected (Level 15)",
+    "alerts_summary": "A critical alert flagged Windows\u2011based malware on this host. The detection suggests the presence of malicious executables or scripts that could compromise confidentiality, integrity, or availability of the system.",
+    "recommendation": "Run a comprehensive anti\u2011malware scan using an up\u2011to\u2011date engine, quarantine any detections, and examine startup items and scheduled tasks. Validate the source of the infection and patch any exploited vulnerabilities.",
+    "risk_score": "Medium"
+  },
+  "OL01LTW-GNR0189": {
+    "key_findings": "- Windows malware detected (Level 15)",
+    "alerts_summary": "Similar to another host, this system reported a Level\u201115 alert for Windows malware, indicating that malicious code was observed on the endpoint.",
+    "recommendation": "Execute a deep malware scan, isolate the endpoint if the threat is active, and review recent file downloads and email attachments. Update endpoint protection signatures and apply any relevant OS patches.",
+    "risk_score": "Medium"
+  },
+  "OL01LTL-GNR0391.onextel.com": {
+    "key_findings": "- Possible kernel level rootkit detected (Level 16)\n- MITRE ATT&CK T1014 (Defense Evasion)",
+    "alerts_summary": "The host triggered a high\u2011severity alert for a potential kernel\u2011level rootkit, again linked to MITRE technique T1014. This indicates a serious compromise that may allow an attacker to hide malicious processes at the kernel level.",
+    "recommendation": "Immediately quarantine the host, capture memory and disk images for forensic analysis, and conduct a rootkit\u2011specific investigation. Consider a full OS reinstall and ensure all security patches are applied before returning the system to production.",
+    "risk_score": "High"
+  }
+}

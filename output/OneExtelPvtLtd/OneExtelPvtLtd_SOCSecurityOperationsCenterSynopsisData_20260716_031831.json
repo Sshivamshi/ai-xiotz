@@ -1,0 +1,92 @@
+{
+  "LAPTOP-RV3HARNB": {
+    "key_findings": [
+      "Repeated executable drops in the Windows root folder (MITRE T1570 \u2013 Lateral Movement).",
+      "Frequent creation of PowerShell/Batch scripts in Temp/User folders (MITRE T1059/T1105 \u2013 Execution / Command\u2011and\u2011Control).",
+      "Multiple high\u2011severity alerts (level\u202f16) for \u201cExecutable file dropped in folder commonly used by malware\u201d.",
+      "Several user\u2011account modification events (MITRE T1098 \u2013 Persistence).",
+      "Overall activity spans the entire day, indicating a sustained compromise."
+    ],
+    "alerts_summary": {
+      "total_alerts": 75,
+      "by_tactic": {
+        "Execution": 55,
+        "Persistence": 10,
+        "Lateral Movement": 10,
+        "Privilege Escalation": 0,
+        "Defense Evasion": 0,
+        "Impact": 0,
+        "Credential Access": 0,
+        "Initial Access": 0
+      }
+    },
+    "recommendation": "Isolate the host immediately. Capture a forensic image of the system drive and memory. Examine the dropped executables and script files for malicious payloads, and block their hash signatures. Review all recent user\u2011account changes and revert unauthorized accounts. Reset local Administrator passwords, enforce MFA, and re\u2011enable Windows Defender real\u2011time protection. Perform a full AV/EDR scan and consider rebuilding the machine if persistence mechanisms cannot be fully removed.",
+    "risk_score": "High"
+  },
+  "Preethi": {
+    "key_findings": [
+      "High volume of user\u2011account change events (MITRE T1098 \u2013 Persistence).",
+      "Group\u2011membership modifications for Administrators/Users/Domain Users (MITRE T1484 \u2013 Privilege Escalation / Defense Evasion).",
+      "Several file\u2011deletion alerts (MITRE T1070.004 / T1485 \u2013 Defense Evasion / Impact).",
+      "Two malware detections for downloadable executables (MITRE T1203 \u2013 Execution).",
+      "One event where Windows Defender real\u2011time protection was disabled."
+    ],
+    "alerts_summary": {
+      "total_alerts": 59,
+      "by_tactic": {
+        "Persistence": 30,
+        "Privilege Escalation": 4,
+        "Defense Evasion": 20,
+        "Impact": 20,
+        "Execution": 2,
+        "Lateral Movement": 0,
+        "Credential Access": 0,
+        "Initial Access": 0
+      }
+    },
+    "recommendation": "Quarantine the affected machine. Audit all account and group changes; revert any unauthorized privilege grants and reset passwords for elevated accounts. Re\u2011enable Windows Defender and verify that no AV exclusions have been added. Investigate the malware\u2011related files; sandbox and hash\u2011block if malicious. Run a comprehensive endpoint scan and monitor for any further anomalous activity. Consider tightening group\u2011policy controls to prevent unauthorized group modifications.",
+    "risk_score": "High"
+  },
+  "DashBoardDEV2": {
+    "key_findings": [
+      "Successful system logon events (MITRE T1078 \u2013 Valid Accounts).",
+      "Repeated file\u2011deletion alerts (MITRE T1070.004 / T1485 \u2013 Defense Evasion / Impact)."
+    ],
+    "alerts_summary": {
+      "total_alerts": 8,
+      "by_tactic": {
+        "Initial Access": 2,
+        "Defense Evasion": 4,
+        "Impact": 4,
+        "Persistence": 0,
+        "Execution": 0,
+        "Privilege Escalation": 0,
+        "Lateral Movement": 0,
+        "Credential Access": 0
+      }
+    },
+    "recommendation": "Verify that the logon was performed by an authorized user and that MFA is enforced. Review the file\u2011deletion events to determine if they are part of normal maintenance or malicious activity. Reinforce least\u2011privilege access on the dashboard server and ensure endpoint protection is active. Run an AV/EDR scan and keep the system patched.",
+    "risk_score": "Medium"
+  },
+  "54-xiotz-varshitha": {
+    "key_findings": [
+      "File\u2011deletion alert (MITRE T1070.004 / T1485 \u2013 Defense Evasion / Impact).",
+      "Short\u2011time multiple Windows Defender warnings (level\u202f16) indicating possible AV evasion attempts."
+    ],
+    "alerts_summary": {
+      "total_alerts": 2,
+      "by_tactic": {
+        "Defense Evasion": 1,
+        "Impact": 1,
+        "Execution": 0,
+        "Persistence": 0,
+        "Privilege Escalation": 0,
+        "Lateral Movement": 0,
+        "Credential Access": 0,
+        "Initial Access": 0
+      }
+    },
+    "recommendation": "Check the integrity of the system and confirm whether the Defender warnings are benign. Run a full malware scan, re\u2011enable real\u2011time protection if it was disabled, and monitor for any further Defender events. Ensure the system is fully patched.",
+    "risk_score": "Low"
+  }
+}

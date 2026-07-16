@@ -1,0 +1,14 @@
+{
+  "HQ-CT-FS-01": {
+    "key_findings": "- 20 critical alerts (Level 15) for Multiple Windows Logon Failures\n- Alerts span from 2026\u201102\u201123T04:36:28Z to 2026\u201102\u201124T06:41:25Z\n- High frequency of failed logins suggests possible brute\u2011force or credential\u2011spraying activity",
+    "alerts_summary": "The host HQ-CT-FS-01 generated twenty critical alerts over a 26\u2011hour window, each flagged by the rule \"Multiple Windows Logon Failures\" (MITRE technique T1110 \u2013 Credential Access). All alerts are at the maximum severity level (15) and indicate repeated unsuccessful authentication attempts from various accounts. No successful login events are present in the provided data, highlighting a sustained attempt to compromise credentials.",
+    "recommendation": "Immediately review the authentication logs on HQ-CT-FS-01 to identify the targeted accounts and source IPs. Enforce or tighten account lockout thresholds and enable multi\u2011factor authentication. Block suspicious IP addresses at the firewall, and audit for any recent password changes or privileged account usage. Continue monitoring for further failed login attempts and consider a password reset for affected accounts.",
+    "risk_score": "High"
+  },
+  "HQLPTAC035": {
+    "key_findings": "- 3 critical alerts (Level 15) concerning user account creation or modification\n- All alerts occurred at the same timestamp (2026\u201102\u201124T04:39:30Z)\n- MITRE technique T1098 \u2013 Persistence (account manipulation)",
+    "alerts_summary": "The host HQLPTAC035 reported three critical alerts at the exact same moment: two for \"User account enabled or created\" and one for \"User account changed\". These events are categorized under the Persistence tactic, indicating that new privileged accounts may have been provisioned or existing accounts altered, which could be an attempt to establish long\u2011term access.",
+    "recommendation": "Correlate these events with change\u2011management logs and administrative activity to verify if the account creation/modification was authorized. If not, immediately disable the newly created or altered accounts, investigate the source user and process, and review audit logs for additional suspicious activity. Strengthen account provisioning controls and ensure that privileged account changes require dual\u2011approval.",
+    "risk_score": "Medium"
+  }
+}

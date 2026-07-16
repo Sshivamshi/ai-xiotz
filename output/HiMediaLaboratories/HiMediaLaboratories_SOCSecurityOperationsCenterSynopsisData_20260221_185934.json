@@ -1,0 +1,62 @@
+{
+  "HQ-CT-FS-01": {
+    "key_findings": "- ~45 Multiple Windows Logon Failures (MITRE T1110) detected between 2026\u201102\u201120 00:10 and 2026\u201102\u201121 13:18\n- All alerts are classified as level 15 (critical)",
+    "alerts_summary": "The file server HQ-CT-FS-01 generated a continuous stream of critical alerts for multiple failed Windows logon attempts throughout the two\u2011day window. The timestamps show persistent activity from early morning on 2026\u201102\u201120 through the afternoon of 2026\u201102\u201121, indicating a likely brute\u2011force or credential\u2011spraying campaign targeting this host. No other event types were reported for this host.",
+    "recommendation": "Immediately lock out or reset any accounts showing repeated failures and enforce account lockout policies. Review firewall and network logs to identify the source IPs of the failed attempts and block them as needed. Enable multi\u2011factor authentication for all privileged accounts on the server and monitor for any successful logons after the lockout period.",
+    "risk_score": "High"
+  },
+  "HQ-AD-01": {
+    "key_findings": "- Multiple user account changes (MITRE T1098) throughout the day\n- Several computer account additions/changes/deletions (MITRE T1136, T1531)\n- Alerts span from 2026\u201102\u201120 03:14 to 2026\u201102\u201121 12:06",
+    "alerts_summary": "The domain controller HQ-AD-01 reported a series of critical alerts related to user and computer account lifecycle events. These include account creations, disabling, and deletions, as well as modifications to computer objects. Such activity suggests potential unauthorized privilege manipulation or malicious persistence attempts within the Active Directory environment.",
+    "recommendation": "Audit all recent account changes on the AD controller, verifying that each creation, modification, or deletion aligns with authorized administrative actions. Enable privileged access workstations for AD admin tasks, enforce strict change\u2011control procedures, and consider implementing Just\u2011In\u2011Time privileged access. Deploy monitoring for abnormal AD change patterns and alert on future suspicious modifications.",
+    "risk_score": "High"
+  },
+  "HQ-TFSDB": {
+    "key_findings": "- ~10 Multiple Windows Logon Failures (MITRE T1110) from 2026\u201102\u201120 20:18 to 2026\u201102\u201121 13:18\n- All alerts are level 15 (critical)",
+    "alerts_summary": "The TFS database server HQ-TFSDB experienced a series of critical failed logon alerts over a 17\u2011hour period covering two consecutive days. The consistent pattern of failures points to either a misconfigured service account or an external brute\u2011force attempt targeting this host.",
+    "recommendation": "Check the service accounts used by TFS for correct password policies and ensure they are not being brute\u2011forced. Implement account lockout thresholds and review recent successful logons for anomalies. If the failures are unauthorized, block the originating IPs and enforce MFA on privileged accounts.",
+    "risk_score": "Medium"
+  },
+  "HQ-Chemdox": {
+    "key_findings": "- 1 Multiple Windows Logon Failure (MITRE T1110) at 13:05 on 2026\u201102\u201121",
+    "alerts_summary": "A single critical alert was generated for HQ-Chemdox indicating a failed Windows logon attempt. No other events were observed for this host during the collection window.",
+    "recommendation": "Verify the legitimacy of the attempted login. If it was accidental, ensure proper password entry; if suspicious, investigate the source IP and consider tightening login restrictions.",
+    "risk_score": "Low"
+  },
+  "HMLTally": {
+    "key_findings": "- 1 Multiple Windows Logon Failure (MITRE T1110) at 13:02 on 2026\u201102\u201121",
+    "alerts_summary": "HMLTally recorded one critical failed logon alert. No additional activity was detected for this host.",
+    "recommendation": "Confirm the user account's activity and source. Apply standard account lockout policies to prevent repeated attempts.",
+    "risk_score": "Low"
+  },
+  "HQLPTMB034": {
+    "key_findings": "- 2 User account disabled/deleted (MITRE T1098/T1531) at 07:36 on 2026\u201102\u201121",
+    "alerts_summary": "Two critical alerts indicate that a user account on HQLPTMB034 was disabled and then immediately enabled/created. This rapid toggle may be part of an account management process or a malicious attempt to hide activity.",
+    "recommendation": "Audit the affected account to ensure it was an authorized change. Reinforce change\u2011control and logging for account enable/disable actions, and consider alerting on rapid toggles.",
+    "risk_score": "Medium"
+  },
+  "HQLPTAC035": {
+    "key_findings": "- 3 User account events (enabled, changed, disabled) at 04:54 on 2026\u201102\u201121",
+    "alerts_summary": "The host reported a sequence of user account events: an account was disabled, then changed, and subsequently enabled/created. All are critical level alerts.",
+    "recommendation": "Review the change history for the impacted account. Ensure that all actions were performed by authorized personnel and that proper documentation exists. Strengthen monitoring for such rapid account state changes.",
+    "risk_score": "Medium"
+  },
+  "HQLPTMB056": {
+    "key_findings": "- 3 User account events (disabled, changed, enabled) at 04:13 on 2026\u201102\u201121",
+    "alerts_summary": "Critical alerts show a user account being disabled/deleted, modified, and re\u2011enabled on HQLPTMB056 within a short timeframe.",
+    "recommendation": "Validate the legitimacy of these changes. Implement stricter approval workflows for account disable/enable actions and generate alerts on any future rapid state changes.",
+    "risk_score": "Medium"
+  },
+  "HQLPTTC093": {
+    "key_findings": "- 5 User account events (enabled, disabled, changed) on 2026\u201102\u201120 around 09:15 and 03:56",
+    "alerts_summary": "Multiple critical alerts indicate a user account on HQLPTTC093 was enabled, disabled, and modified within minutes. This pattern may suggest an abuse of privileged capabilities or a testing activity.",
+    "recommendation": "Cross\u2011check with change\u2011management tickets. If unauthorized, immediately lock the account and investigate the source. Enforce MFA and limit who can perform enable/disable operations.",
+    "risk_score": "Medium"
+  },
+  "HQLPTIT009": {
+    "key_findings": "- 3 User account events (disabled, enabled, changed) at 03:56 on 2026\u201102\u201120",
+    "alerts_summary": "Critical alerts from HQLPTIT009 show a user account being disabled, then enabled/created, and subsequently changed, all within seconds.",
+    "recommendation": "Audit the account's activity log. Ensure proper authorization for these actions and consider adding a delay or approval step before re\u2011enabling disabled accounts.",
+    "risk_score": "Medium"
+  }
+}

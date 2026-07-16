@@ -1,0 +1,6837 @@
+[
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "KYZrf5wB9TqYOSdwMDHt",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:54:07.108Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK004",
+            "ipAddress": "192.168.23.14",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK004 logged using Remote Desktop Connection (RDP) from ip:192.168.23.14.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:24:07.108+0530"
+    },
+    "sort": [
+      1771664047108
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "ynRef5wB9TqYOSdwHH3I",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:41:42.917Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230QA001",
+            "ipAddress": "192.168.4.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230QA001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:11:42.917+0530"
+    },
+    "sort": [
+      1771663302917
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "r29af5wB9TqYOSdwd8UI",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:38:48.687Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK007",
+            "ipAddress": "192.168.23.11",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK007 logged using Remote Desktop Connection (RDP) from ip:192.168.23.11.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:08:48.687+0530"
+    },
+    "sort": [
+      1771663128687
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "8VRGf5wB9TqYOSdwCxyT",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:14:52.995Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK003",
+            "ipAddress": "192.168.23.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK003 logged using Remote Desktop Connection (RDP) from ip:192.168.23.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T13:44:52.995+0530"
+    },
+    "sort": [
+      1771661692995
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "UVJEf5wB9TqYOSdw4omo",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:13:25.395Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200hk008",
+            "ipAddress": "192.168.23.15",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200hk008 logged using Remote Desktop Connection (RDP) from ip:192.168.23.15.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T13:43:25.395+0530"
+    },
+    "sort": [
+      1771661605395
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "3jcvf5wB9TqYOSdwMtfQ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T07:52:03.606Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD004",
+            "ipAddress": "192.168.4.12",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD004 logged using Remote Desktop Connection (RDP) from ip:192.168.4.12.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T13:22:03.606+0530"
+    },
+    "sort": [
+      1771660323606
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "GCQff5wB9TqYOSdw1EUu",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T07:35:17.003Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK006",
+            "ipAddress": "192.168.23.3",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK006 logged using Remote Desktop Connection (RDP) from ip:192.168.23.3.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T13:05:17.003+0530"
+    },
+    "sort": [
+      1771659317003
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "HuLxfpwB9TqYOSdwqHyt",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:43:37.129Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:13:37.129+0530"
+    },
+    "sort": [
+      1771656217129
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "g-LxfpwB9TqYOSdwpHTG",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:43:18.869Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:13:18.869+0530"
+    },
+    "sort": [
+      1771656198869
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "ieHwfpwB9TqYOSdw-HjP",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:42:36.962Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:12:36.962+0530"
+    },
+    "sort": [
+      1771656156962
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "E-DwfpwB9TqYOSdwRVYe",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:42:06.502Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:12:06.502+0530"
+    },
+    "sort": [
+      1771656126502
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "t9_vfpwB9TqYOSdwnT8h",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:41:44.831Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:11:44.831+0530"
+    },
+    "sort": [
+      1771656104831
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "YN7vfpwB9TqYOSdwIHEV",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:41:35.161Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:11:35.161+0530"
+    },
+    "sort": [
+      1771656095161
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "cN3ufpwB9TqYOSdwl4lZ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:41:12.861Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:11:12.861+0530"
+    },
+    "sort": [
+      1771656072861
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "KNDlfpwB9TqYOSdwoR74",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:30:25.585Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD012",
+            "ipAddress": "192.168.4.62",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD012 logged using Remote Desktop Connection (RDP) from ip:192.168.4.62.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:00:25.585+0530"
+    },
+    "sort": [
+      1771655425585
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "wMzjfpwB9TqYOSdwb9RE",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:28:56.736Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230GI001",
+            "ipAddress": "192.168.4.34",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230GI001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.34.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:58:56.736+0530"
+    },
+    "sort": [
+      1771655336736
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "BMPdfpwB9TqYOSdwHeGw",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:22:24.849Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:52:24.849+0530"
+    },
+    "sort": [
+      1771654944849
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "ocPcfpwB9TqYOSdwhQZI",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:21:45.709Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:51:45.709+0530"
+    },
+    "sort": [
+      1771654905709
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "gbPSfpwB9TqYOSdwEMm8",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:10:20.685Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230QA002",
+            "ipAddress": "192.168.4.33",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230QA002 logged using Remote Desktop Connection (RDP) from ip:192.168.4.33.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:40:20.685+0530"
+    },
+    "sort": [
+      1771654220685
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "bZi-fpwB9TqYOSdw5BXJ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:49:23.463Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD012",
+            "ipAddress": "192.168.4.62",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD012 logged using Remote Desktop Connection (RDP) from ip:192.168.4.62.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:19:23.463+0530"
+    },
+    "sort": [
+      1771652963463
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "EoezfpwB9TqYOSdwtJu1",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:37:11.032Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:07:11.032+0530"
+    },
+    "sort": [
+      1771652231032
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "rIezfpwB9TqYOSdwiT22",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:36:58.764Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:06:58.764+0530"
+    },
+    "sort": [
+      1771652218764
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "S4KwfpwB9TqYOSdwn9Bt",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:33:48.666Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:03:48.666+0530"
+    },
+    "sort": [
+      1771652028666
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "x32tfpwB9TqYOSdwKKVy",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:30:01.615Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:00:01.615+0530"
+    },
+    "sort": [
+      1771651801615
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "71aVfpwB9TqYOSdwCvHq",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T05:03:40.871Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE012",
+            "ipAddress": "192.168.22.21",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE012 logged using Remote Desktop Connection (RDP) from ip:192.168.22.21.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T10:33:40.871+0530"
+    },
+    "sort": [
+      1771650220871
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "aECHfpwB9TqYOSdwjPjO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T04:48:56.687Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100cl012",
+            "ipAddress": "192.168.2.44",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100cl012 logged using Remote Desktop Connection (RDP) from ip:192.168.2.44.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T10:18:56.687+0530"
+    },
+    "sort": [
+      1771649336687
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "wix6fpwB9TqYOSdwnV1R",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T04:32:07.849Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL008",
+            "ipAddress": "192.168.2.41",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL008 logged using Remote Desktop Connection (RDP) from ip:192.168.2.41.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T10:02:07.849+0530"
+    },
+    "sort": [
+      1771648327849
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "NxFofpwB9TqYOSdwZKUH",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T04:14:55.086Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100HU003",
+            "ipAddress": "192.168.2.13",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100HU003 logged using Remote Desktop Connection (RDP) from ip:192.168.2.13.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:44:55.086+0530"
+    },
+    "sort": [
+      1771647295086
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "HQ1lfpwB9TqYOSdwSorJ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T04:11:31.282Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK004",
+            "ipAddress": "192.168.23.14",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK004 logged using Remote Desktop Connection (RDP) from ip:192.168.23.14.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:41:31.282+0530"
+    },
+    "sort": [
+      1771647091282
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "sQdgfpwB9TqYOSdwdDQJ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T04:05:38.581Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK006",
+            "ipAddress": "192.168.23.3",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK006 logged using Remote Desktop Connection (RDP) from ip:192.168.23.3.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:35:38.581+0530"
+    },
+    "sort": [
+      1771646738581
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "qPpWfpwB9TqYOSdwaf8I",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:55:06.049Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230QA001",
+            "ipAddress": "192.168.4.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230QA001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:25:06.049+0530"
+    },
+    "sort": [
+      1771646106049
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "RvhUfpwB9TqYOSdwm6_k",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:52:21.026Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK003",
+            "ipAddress": "192.168.23.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK003 logged using Remote Desktop Connection (RDP) from ip:192.168.23.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:22:21.026+0530"
+    },
+    "sort": [
+      1771645941026
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "W_VRfpwB9TqYOSdw9I0V",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:50:03.438Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD012",
+            "ipAddress": "192.168.4.62",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD012 logged using Remote Desktop Connection (RDP) from ip:192.168.4.62.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:20:03.438+0530"
+    },
+    "sort": [
+      1771645803438
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "svJPfpwB9TqYOSdwa4Vs",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:47:38.872Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD012",
+            "ipAddress": "192.168.4.62",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD012 logged using Remote Desktop Connection (RDP) from ip:192.168.4.62.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:17:38.872+0530"
+    },
+    "sort": [
+      1771645658872
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "KO5MfpwB9TqYOSdwH_1k",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:44:01.859Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL009",
+            "ipAddress": "192.168.2.48",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL009 logged using Remote Desktop Connection (RDP) from ip:192.168.2.48.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:14:01.859+0530"
+    },
+    "sort": [
+      1771645441859
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "_uNBfpwB9TqYOSdwtUDd",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:32:38.895Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200hk008",
+            "ipAddress": "192.168.23.15",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200hk008 logged using Remote Desktop Connection (RDP) from ip:192.168.23.15.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:02:38.895+0530"
+    },
+    "sort": [
+      1771644758895
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "Xdo3fpwB9TqYOSdwycC2",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T03:21:49.720Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD004",
+            "ipAddress": "192.168.4.12",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD004 logged using Remote Desktop Connection (RDP) from ip:192.168.4.12.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T08:51:49.720+0530"
+    },
+    "sort": [
+      1771644109720
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "gxM6fJwBReRHcUWqSok5",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T18:05:19.207Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "hmctadmin",
+            "ipAddress": "192.168.99.238",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\hmctadmin logged using Remote Desktop Connection (RDP) from ip:192.168.99.238.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T23:35:19.207+0530"
+    },
+    "sort": [
+      1771610719207
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "ghM6fJwBReRHcUWqSok5",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T18:05:19.196Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "hmctadmin",
+            "ipAddress": "192.168.99.238",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\hmctadmin logged using Remote Desktop Connection (RDP) from ip:192.168.99.238.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T23:35:19.196+0530"
+    },
+    "sort": [
+      1771610719196
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "IPL9epwBReRHcUWqkkMK",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T12:09:16.484Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL003",
+            "ipAddress": "192.168.2.47",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL003 logged using Remote Desktop Connection (RDP) from ip:192.168.2.47.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T17:39:16.484+0530"
+    },
+    "sort": [
+      1771589356484
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "vrbZepwBReRHcUWqqWaH",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T11:32:01.372Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD001",
+            "ipAddress": "192.168.4.11",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.11.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T17:02:01.372+0530"
+    },
+    "sort": [
+      1771587121372
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "MDmfepwBReRHcUWqysXh",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:31:41.164Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD001",
+            "ipAddress": "192.168.4.11",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.11.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:01:41.164+0530"
+    },
+    "sort": [
+      1771583501164
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "iDSdepwBReRHcUWqfFHr",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:27:42.247Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE007",
+            "ipAddress": "192.168.22.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE007 logged using Remote Desktop Connection (RDP) from ip:192.168.22.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:57:42.247+0530"
+    },
+    "sort": [
+      1771583262247
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "viGYepwBReRHcUWqxUGw",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:19:48.769Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL011",
+            "ipAddress": "192.168.2.96",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL011 logged using Remote Desktop Connection (RDP) from ip:192.168.2.96.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:49:48.769+0530"
+    },
+    "sort": [
+      1771582788769
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "zR-XepwBReRHcUWq43IX",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:19:42.478Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK003",
+            "ipAddress": "192.168.23.16",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK003 logged using Remote Desktop Connection (RDP) from ip:192.168.23.16.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:49:42.478+0530"
+    },
+    "sort": [
+      1771582782478
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "Ww2PepwBReRHcUWqvPXk",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:16:43.986Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL010",
+            "ipAddress": "192.168.2.30",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL010 logged using Remote Desktop Connection (RDP) from ip:192.168.2.30.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:46:43.986+0530"
+    },
+    "sort": [
+      1771582603986
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "f19DepwBReRHcUWqvMNw",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T08:52:11.998Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD001",
+            "ipAddress": "192.168.4.11",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.11.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:22:11.998+0530"
+    },
+    "sort": [
+      1771577531998
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "2bbreZwBReRHcUWqakni",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T07:11:07.733Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD007",
+            "ipAddress": "192.168.4.20",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD007 logged using Remote Desktop Connection (RDP) from ip:192.168.4.20.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:41:07.733+0530"
+    },
+    "sort": [
+      1771571467733
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "JY3ZeZwBReRHcUWqCu_j",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T06:57:11.756Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL001",
+            "ipAddress": "192.168.2.103",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL001 logged using Remote Desktop Connection (RDP) from ip:192.168.2.103.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:27:11.756+0530"
+    },
+    "sort": [
+      1771570631756
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "5wqbeZwBReRHcUWqakB8",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T05:47:14.353Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\2110WR008 logged using Remote Desktop Connection (RDP) from ip:192.168.21.18.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T11:17:14.353+0530"
+    },
+    "sort": [
+      1771566434353
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "LuiLeZwBReRHcUWqPDqP",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T05:26:45.634Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL014 logged using Remote Desktop Connection (RDP) from ip:192.168.2.49.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:56:45.634+0530"
+    },
+    "sort": [
+      1771565205634
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "xcyCeZwBReRHcUWqM_-l",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T05:15:21.382Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD009",
+            "ipAddress": "192.168.5.195",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD009 logged using Remote Desktop Connection (RDP) from ip:192.168.5.195.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:45:21.382+0530"
+    },
+    "sort": [
+      1771564521382
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "foReeZwBReRHcUWqqHpT",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T04:36:53.481Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1160DU005",
+            "ipAddress": "192.168.3.59",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1160DU005 logged using Remote Desktop Connection (RDP) from ip:192.168.3.59.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:06:53.481+0530"
+    },
+    "sort": [
+      1771562213481
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "x4JdeZwBReRHcUWqljbZ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T04:36:23.249Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100cl006",
+            "ipAddress": "192.168.2.152",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100cl006 logged using Remote Desktop Connection (RDP) from ip:192.168.2.152.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:06:23.249+0530"
+    },
+    "sort": [
+      1771562183249
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "t1tMeZwBReRHcUWqrvEC",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T04:18:09.810Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR005",
+            "ipAddress": "192.168.21.15",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\2110WR005 logged using Remote Desktop Connection (RDP) from ip:192.168.21.15.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:48:09.810+0530"
+    },
+    "sort": [
+      1771561089810
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "3zk7eZwBReRHcUWq0Hum",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T04:03:39.171Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD007",
+            "ipAddress": "192.168.4.20",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230PD007 logged using Remote Desktop Connection (RDP) from ip:192.168.4.20.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:33:39.171+0530"
+    },
+    "sort": [
+      1771560219171
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "ODE3eZwBReRHcUWqa6TV",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:59:27.881Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL008",
+            "ipAddress": "192.168.2.41",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL008 logged using Remote Desktop Connection (RDP) from ip:192.168.2.41.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:29:27.881+0530"
+    },
+    "sort": [
+      1771559967881
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "kCgyeZwBReRHcUWqJ0qj",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:56:43.975Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE006",
+            "ipAddress": "192.168.22.18",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1190HE006 logged using Remote Desktop Connection (RDP) from ip:192.168.22.18.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:26:43.975+0530"
+    },
+    "sort": [
+      1771559803975
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "jSUweZwBReRHcUWqiHHQ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:49:18.686Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230QA005",
+            "ipAddress": "192.168.4.17",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230QA005 logged using Remote Desktop Connection (RDP) from ip:192.168.4.17.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:19:18.686+0530"
+    },
+    "sort": [
+      1771559358686
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "lhgneZwBReRHcUWq7WRA",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:46:24.219Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200hk008",
+            "ipAddress": "192.168.23.15",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200hk008 logged using Remote Desktop Connection (RDP) from ip:192.168.23.15.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:16:24.219+0530"
+    },
+    "sort": [
+      1771559184219
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "WhgneZwBReRHcUWqshCo",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:45:54.689Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK011",
+            "ipAddress": "192.168.23.26",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1200HK011 logged using Remote Desktop Connection (RDP) from ip:192.168.23.26.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:15:54.689+0530"
+    },
+    "sort": [
+      1771559154689
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "hhcneZwBReRHcUWqZHxF",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:42:03.329Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230DS001",
+            "ipAddress": "192.168.4.43",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1230DS001 logged using Remote Desktop Connection (RDP) from ip:192.168.4.43.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:12:03.329+0530"
+    },
+    "sort": [
+      1771558923329
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "nhUmeZwBReRHcUWqP_Uh",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:41:20.401Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL009",
+            "ipAddress": "192.168.2.48",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100CL009 logged using Remote Desktop Connection (RDP) from ip:192.168.2.48.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:11:20.401+0530"
+    },
+    "sort": [
+      1771558880401
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "jw8heZwBReRHcUWqo9U3",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T03:35:11.196Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100cl006",
+            "ipAddress": "192.168.2.152",
+            "logonType": "10"
+          },
+          "system": {
+            "severityValue": "AUDIT_SUCCESS"
+          }
+        }
+      },
+      "rule": {
+        "level": 12,
+        "description": "User: HIMEDIALABS\\1100cl006 logged using Remote Desktop Connection (RDP) from ip:192.168.2.152.",
+        "mitre": {
+          "technique": [
+            "Remote Desktop Protocol",
+            "Domain Accounts"
+          ],
+          "id": [
+            "T1021.001",
+            "T1078.002"
+          ],
+          "tactic": [
+            "Lateral Movement",
+            "Defense Evasion",
+            "Persistence",
+            "Privilege Escalation",
+            "Initial Access"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:05:11.196+0530"
+    },
+    "sort": [
+      1771558511196
+    ],
+    "_query_name": "🚨High - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "SY5xf5wB9TqYOSdwGILv",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-21T09:02:26.774Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "administrator@vsphere.local",
+            "logonType": "4"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:32:26.774+0530"
+    },
+    "sort": [
+      1771664546774
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "uo5wf5wB9TqYOSdwzh6q",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T09:01:28.277Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK006",
+            "ipAddress": "192.168.23.3",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:31:28.277+0530"
+    },
+    "sort": [
+      1771664488277
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "141wf5wB9TqYOSdwhLZw",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T09:00:46.256Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK006",
+            "ipAddress": "192.168.23.3",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:30:46.256+0530"
+    },
+    "sort": [
+      1771664446256
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "bXtjf5wB9TqYOSdwh9a8",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T08:44:54.401Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "administrator@vsphere.local",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:14:54.401+0530"
+    },
+    "sort": [
+      1771663494401
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "kXBbf5wB9TqYOSdwJqTT",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-21T08:39:11.753Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "administrator@vsphere.local",
+            "logonType": "4"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:09:11.753+0530"
+    },
+    "sort": [
+      1771663151753
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "SW9af5wB9TqYOSdwOHiC",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T08:38:21.793Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1200HK007",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T14:08:21.793+0530"
+    },
+    "sort": [
+      1771663101793
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "Rg0Pf5wB9TqYOSdwY8T8",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T07:17:19.124Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "2110WR008",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:47:19.124+0530"
+    },
+    "sort": [
+      1771658239124
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "JvgAf5wB9TqYOSdweiF-",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:59:00.645Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200hk008",
+            "ipAddress": "192.168.23.15",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:29:00.645+0530"
+    },
+    "sort": [
+      1771657140645
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "Fuj1fpwB9TqYOSdwrGxO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T06:49:13.464Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220tc059",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:19:13.464+0530"
+    },
+    "sort": [
+      1771656553464
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "zeb0fpwB9TqYOSdwUHiM",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T06:47:42.061Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1100CL031",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:17:42.061+0530"
+    },
+    "sort": [
+      1771656462061
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "p9PofpwB9TqYOSdwFhfn",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:33:44.792Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK004",
+            "ipAddress": "192.168.23.14",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T12:03:44.792+0530"
+    },
+    "sort": [
+      1771655624792
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "b7nWfpwB9TqYOSdwK9LS",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-21T06:14:49.513Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK003",
+            "ipAddress": "192.168.23.16",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:44:49.513+0530"
+    },
+    "sort": [
+      1771654489513
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "D7PRfpwB9TqYOSdwtkHB",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T06:09:57.908Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230QA002",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:39:57.908+0530"
+    },
+    "sort": [
+      1771654197908
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "1LPRfpwB9TqYOSdwlxKA",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T06:09:49.912Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230QA002",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:39:49.912+0530"
+    },
+    "sort": [
+      1771654189912
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "yLLRfpwB9TqYOSdwg_vz",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T06:09:42.903Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230QA002",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T11:39:42.903+0530"
+    },
+    "sort": [
+      1771654182903
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "i2mffpwB9TqYOSdwqkOK",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T05:15:16.825Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MB057",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T10:45:16.825+0530"
+    },
+    "sort": [
+      1771650916825
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "k1yYfpwB9TqYOSdwM5rE",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T05:07:08.097Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220tc059",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T10:37:08.097+0530"
+    },
+    "sort": [
+      1771650428097
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "HiJ0fpwB9TqYOSdwQH8i",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T04:26:20.573Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230PD011",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:56:20.573+0530"
+    },
+    "sort": [
+      1771647980573
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "VfpVfpwB9TqYOSdw9HSh",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T03:54:20.523Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220RD003",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:24:20.523+0530"
+    },
+    "sort": [
+      1771646060523
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "GfpVfpwB9TqYOSdw9HSH",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T03:54:14.202Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220RD003",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T09:24:14.202+0530"
+    },
+    "sort": [
+      1771646054202
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "h907fpwB9TqYOSdwDUr2",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T03:25:23.761Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MKE004",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T08:55:23.761+0530"
+    },
+    "sort": [
+      1771644323761
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "sN06fpwB9TqYOSdw5izk",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T03:25:12.919Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MKE004",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T08:55:12.919+0530"
+    },
+    "sort": [
+      1771644312919
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "Bdc0fpwB9TqYOSdwDP1r",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-21T03:17:43.680Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220AC019",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-21T08:47:43.680+0530"
+    },
+    "sort": [
+      1771643863680
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "rxM6fJwBReRHcUWqF2Nt",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T18:05:05.688Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "hmctadmin",
+            "ipAddress": "192.168.99.238",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T23:35:05.688+0530"
+    },
+    "sort": [
+      1771610705688
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "aEhBe5wBReRHcUWqrYr1",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:25:29.727Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:55:29.727+0530"
+    },
+    "sort": [
+      1771593929727
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "qElCe5wBReRHcUWqOhGZ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:25:29.727Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:55:29.727+0530"
+    },
+    "sort": [
+      1771593929727
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "Z0hBe5wBReRHcUWq6MGP",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:25:29.727Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:55:29.727+0530"
+    },
+    "sort": [
+      1771593929727
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "fkhBe5wBReRHcUWqSChk",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:25:27.788Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:55:27.788+0530"
+    },
+    "sort": [
+      1771593927788
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "ikQ9e5wBReRHcUWq1b95",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "oEQ9e5wBReRHcUWqqpJ9",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "mUQ9e5wBReRHcUWqrpdm",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "pEQ9e5wBReRHcUWqsptO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "7UQ9e5wBReRHcUWqtp43",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "V0Q9e5wBReRHcUWquqMf",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "BkQ9e5wBReRHcUWqj3ck",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "Z0Q9e5wBReRHcUWq8NjQ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "HkU-e5wBReRHcUWqVkNp",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "sEU-e5wBReRHcUWqKxJp",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "-0U-e5wBReRHcUWqNx8j",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:58.716Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:58.716+0530"
+    },
+    "sort": [
+      1771593838716
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "jkM8e5wBReRHcUWqUim0",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.12.38",
+        "name": "HMLTally"
+      },
+      "@timestamp": "2026-02-20T13:23:42.424Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "NtLmSsp",
+            "targetUserName": "backupadm",
+            "ipAddress": "192.168.0.106",
+            "logonType": "3"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T18:53:42.424+0530"
+    },
+    "sort": [
+      1771593822424
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "mvgCe5wBReRHcUWqWIfb",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T12:15:59.626Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T17:45:59.626+0530"
+    },
+    "sort": [
+      1771589759626
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "M-76epwBReRHcUWqlD1N",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T12:07:22.342Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200HK011",
+            "ipAddress": "192.168.23.26",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T17:37:22.342+0530"
+    },
+    "sort": [
+      1771589242342
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "mun3epwBReRHcUWqQJmo",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T12:03:41.494Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220TC074",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T17:33:41.494+0530"
+    },
+    "sort": [
+      1771589021494
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "CnW6epwBReRHcUWqAhvO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:55:23.336Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:25:23.336+0530"
+    },
+    "sort": [
+      1771584923336
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "C3W6epwBReRHcUWqAhvO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:55:23.304Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:25:23.304+0530"
+    },
+    "sort": [
+      1771584923304
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "-kqnepwBReRHcUWqDoGb",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:37:25.589Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD007",
+            "ipAddress": "192.168.4.20",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:07:25.589+0530"
+    },
+    "sort": [
+      1771583845589
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "I0qmepwBReRHcUWq90wj",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:37:23.493Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1230PD007",
+            "ipAddress": "192.168.4.20",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:07:23.493+0530"
+    },
+    "sort": [
+      1771583843493
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "8kelepwBReRHcUWqrkzv",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T10:36:09.679Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230GI001",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T16:06:09.679+0530"
+    },
+    "sort": [
+      1771583769679
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "HAyOepwBReRHcUWq6VLp",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:14:39.463Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:44:39.463+0530"
+    },
+    "sort": [
+      1771582479463
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "AwyOepwBReRHcUWqzhag",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:14:20.982Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:44:20.982+0530"
+    },
+    "sort": [
+      1771582460982
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "_gyOepwBReRHcUWqzhWS",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T10:14:20.915Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE003",
+            "ipAddress": "192.168.22.19",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:44:20.915+0530"
+    },
+    "sort": [
+      1771582460915
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "zPWEepwBReRHcUWqYhQs",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:58:53.823Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE006",
+            "ipAddress": "192.168.22.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:28:53.823+0530"
+    },
+    "sort": [
+      1771581533823
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "UOp_epwBReRHcUWqm2hj",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:57:44.913Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL003",
+            "ipAddress": "192.168.2.47",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:27:44.913+0530"
+    },
+    "sort": [
+      1771581464913
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "Nep_epwBReRHcUWql2F4",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:57:44.737Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL003",
+            "ipAddress": "192.168.2.47",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:27:44.737+0530"
+    },
+    "sort": [
+      1771581464737
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "pstxepwBReRHcUWqu_Dy",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:40:45.925Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:10:45.925+0530"
+    },
+    "sort": [
+      1771580445925
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "QMtxepwBReRHcUWqRgGb",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:40:06.468Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:10:06.468+0530"
+    },
+    "sort": [
+      1771580406468
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "UcpxepwBReRHcUWqQvqz",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:40:06.468Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:10:06.468+0530"
+    },
+    "sort": [
+      1771580406468
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "gMpxepwBReRHcUWqJ8Jb",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:40:06.465Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:10:06.465+0530"
+    },
+    "sort": [
+      1771580406465
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "e8pxepwBReRHcUWqJ8Jb",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:40:06.282Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "2110WR008",
+            "ipAddress": "192.168.21.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T15:10:06.282+0530"
+    },
+    "sort": [
+      1771580406282
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "5qBhepwBReRHcUWqsXe4",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:25:03.914Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:55:03.914+0530"
+    },
+    "sort": [
+      1771579503914
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "7JRbepwBReRHcUWq7Fjg",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:19:04.566Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1200hk008",
+            "ipAddress": "192.168.23.15",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:49:04.566+0530"
+    },
+    "sort": [
+      1771579144566
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "qYdVepwBReRHcUWqtibJ",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:12:44.639Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:42:44.639+0530"
+    },
+    "sort": [
+      1771578764639
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "sIBSepwBReRHcUWq1M5a",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:09:27.513Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:39:27.513+0530"
+    },
+    "sort": [
+      1771578567513
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "v4BSepwBReRHcUWqvJzo",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:09:27.512Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:39:27.512+0530"
+    },
+    "sort": [
+      1771578567512
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "rH9SepwBReRHcUWqbvHK",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T09:08:58.160Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1190HE006",
+            "ipAddress": "192.168.22.18",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T14:38:58.160+0530"
+    },
+    "sort": [
+      1771578538160
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "K4rXeZwBReRHcUWqbE5q",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T06:47:46.634Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Negotiat",
+            "targetUserName": "1100CL014",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:17:46.634+0530"
+    },
+    "sort": [
+      1771570066634
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "vIrXeZwBReRHcUWqUQIH",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T06:47:32.022Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:17:32.022+0530"
+    },
+    "sort": [
+      1771570052022
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "1YnXeZwBReRHcUWqTfce",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T06:47:31.999Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:17:31.999+0530"
+    },
+    "sort": [
+      1771570051999
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "vorXeZwBReRHcUWqUQIH",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T06:47:31.952Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100CL014",
+            "ipAddress": "192.168.2.49",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T12:17:31.952+0530"
+    },
+    "sort": [
+      1771570051952
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "ROWJeZwBReRHcUWqriAF",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.11.234",
+        "name": "DESKTOP-TIOBH8H"
+      },
+      "@timestamp": "2026-02-20T05:19:33.772Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "HiMedia",
+            "ipAddress": "127.0.0.1",
+            "logonType": "2"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:49:33.772+0530"
+    },
+    "sort": [
+      1771564773772
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "2L16eZwBReRHcUWq3MRy",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T05:11:43.727Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220HR003",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:41:43.727+0530"
+    },
+    "sort": [
+      1771564303727
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "kKVveZwBReRHcUWqK9yy",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T04:56:50.704Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MB067",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:26:50.704+0530"
+    },
+    "sort": [
+      1771563410704
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "4YBdeZwBReRHcUWqBvdT",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.235",
+        "name": "HQ-CT-APP01-04"
+      },
+      "@timestamp": "2026-02-20T04:36:14.875Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "User32",
+            "targetUserName": "1100cl006",
+            "ipAddress": "192.168.2.152",
+            "logonType": "7"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T10:06:14.875+0530"
+    },
+    "sort": [
+      1771562174875
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "OTQ5eZwBReRHcUWqFZxX",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T04:01:13.919Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MB072",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:31:13.919+0530"
+    },
+    "sort": [
+      1771560073919
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "IjM4eZwBReRHcUWqq9m6",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T04:00:32.879Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220MB072",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:30:32.879+0530"
+    },
+    "sort": [
+      1771560032879
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "gSgyeZwBReRHcUWqCRIT",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T03:56:12.419Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230MN002",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:26:12.419+0530"
+    },
+    "sort": [
+      1771559772419
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "4SgyeZwBReRHcUWqCBBS",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T03:54:17.979Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1230MN002",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:24:17.979+0530"
+    },
+    "sort": [
+      1771559657979
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "0yYxeZwBReRHcUWqEUqP",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T03:49:38.069Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220TC119",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:19:38.069+0530"
+    },
+    "sort": [
+      1771559378069
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "xCQweZwBReRHcUWqOvmz",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T03:49:18.679Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220TC119",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T09:19:18.679+0530"
+    },
+    "sort": [
+      1771559358679
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "kvYEeZwBReRHcUWqMQls",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.21",
+        "name": "HQ-CT-01"
+      },
+      "@timestamp": "2026-02-20T03:07:21.205Z",
+      "data": {
+        "win": {
+          "eventdata": {
+            "logonProcessName": "Advapi",
+            "targetUserName": "1220mkd018",
+            "logonType": "8"
+          },
+          "system": {
+            "severityValue": "AUDIT_FAILURE"
+          }
+        }
+      },
+      "rule": {
+        "level": 11,
+        "description": "Logon Failure - Unknown user or bad password",
+        "mitre": {
+          "technique": [
+            "Account Access Removal"
+          ],
+          "id": [
+            "T1531"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      },
+      "timestamp": "2026-02-20T08:37:21.205+0530"
+    },
+    "sort": [
+      1771556841205
+    ],
+    "_query_name": "🕵️ Medium - Auth Failures - Local"
+  }
+]

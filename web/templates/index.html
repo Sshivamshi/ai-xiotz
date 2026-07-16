@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xIoTz Intelligent Cyber Operation Center</title>
+  <link rel="icon" href="/static/favicon.svg">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+  <div id="login-view">
+    <div class="platform-card" id="platform-picker">
+      <p class="hint" style="text-transform:uppercase;letter-spacing:.12em;font-weight:700">Select your platform</p>
+      <h1>Intelligent Cyber Operation Center</h1>
+      <p class="hint">Continue with your branded workspace.</p>
+      <div class="brand-actions">
+        <button type="button" id="btn-xiotz">Continue as xIoTz</button>
+        <button type="button" class="ghost" id="btn-unishield">Continue as UniShield</button>
+      </div>
+    </div>
+
+    <div class="login-card hidden" id="login-form" data-brand="xiotz">
+      <img id="login-logo" class="login-logo hidden" alt="Brand logo">
+      <button type="button" class="ghost" id="change-platform" style="margin-bottom:12px">Change Platform</button>
+      <h1>Sign in</h1>
+      <p class="hint">Authenticate against the configured Elasticsearch endpoint.</p>
+      <form id="login-form-el">
+        <div class="field"><label>Username</label><input id="login-username" autocomplete="username" required></div>
+        <div class="field"><label>Password</label><input id="login-password" type="password" autocomplete="current-password" required></div>
+        <details style="margin:10px 0 14px">
+          <summary>Terms &amp; Conditions</summary>
+          <p class="hint">By logging in, you acknowledge full responsibility for actions performed within this platform and agree to comply with all security and organizational policies.</p>
+        </details>
+        <button type="submit" style="width:100%">Login</button>
+        <p class="login-error" id="login-error"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="app-view" class="hidden">
+    <aside class="sidebar">
+      <div class="user-card">
+        <div class="avatar">U</div>
+        <div>
+          <strong id="username-label">User</strong>
+          <small>● Online</small>
+        </div>
+      </div>
+      <button type="button" class="ghost" id="signout-btn" style="width:100%;margin-bottom:12px">Sign Out</button>
+
+      <h2>Report Customization</h2>
+      <div class="field"><label>Customer Name</label><select id="customer-select"></select></div>
+      <div class="field"><label>Address</label><textarea id="customer-address"></textarea></div>
+
+      <h2>Query Selection</h2>
+      <div class="field"><label>Cyber Operation Category</label><select id="main-category"></select></div>
+      <div class="field"><label>Features</label><select id="sub-category"></select></div>
+      <div class="field"><label>Categories</label><div class="chip-list" id="query-list"></div></div>
+      <div class="field"><label>Fields</label><div class="chip-list" id="field-list"></div></div>
+      <div class="field"><label>Fields to Visualize</label><div class="chip-list" id="viz-list"></div></div>
+
+      <h2>Time</h2>
+      <div class="field">
+        <label><input type="radio" name="time-mode" value="quick" checked> Quick Select</label>
+        <label><input type="radio" name="time-mode" value="custom"> Custom Date Range</label>
+      </div>
+      <div class="field" id="quick-wrap">
+        <label>Days</label>
+        <select id="quick-days">
+          <option value="1">1</option>
+          <option value="7" selected>7</option>
+          <option value="30">30</option>
+          <option value="90">90</option>
+        </select>
+      </div>
+      <div class="field hidden" id="custom-wrap">
+        <label>Start</label><input type="datetime-local" id="custom-start">
+        <label style="margin-top:8px">End</label><input type="datetime-local" id="custom-end">
+      </div>
+
+      <h2>Agents</h2>
+      <button type="button" class="ghost" id="load-agents-btn" style="width:100%">Load Agents</button>
+      <div id="agent-filters" style="margin-top:10px"></div>
+
+      <h2>Custom Instructions</h2>
+      <div class="field"><textarea id="custom-instructions" placeholder="Optional guidance for the AI summary"></textarea></div>
+
+      <button type="button" id="generate-btn" style="width:100%;margin-top:8px">Generate AI Summary</button>
+      <div class="progress-wrap hidden" id="progress-wrap">
+        <div class="hint" id="progress-msg">Starting…</div>
+        <div class="progress-bar"><span id="progress-bar"></span></div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar-head">
+          <div>
+            <p class="hint" style="margin:0;text-transform:uppercase;letter-spacing:.12em;font-weight:700">xIoTz</p>
+            <h1>Intelligent Cyber Operation Center</h1>
+            <p class="lede">Cross-category security intelligence, risk forecasting, and forensic investigation.</p>
+          </div>
+        </div>
+        <nav class="nav-tabs">
+          <button type="button" data-page="report" class="active">Cyber Intelligence Report</button>
+          <button type="button" data-page="charts">Statistical Infographics</button>
+          <button type="button" data-page="risk">Risk Predictions</button>
+          <button type="button" data-page="forensic">Forensic Evidences</button>
+          <button type="button" data-page="entities">Entity Lens</button>
+          <button type="button" data-page="ml">ML Analytics</button>
+        </nav>
+      </header>
+
+      <main class="content">
+        <section class="page" id="page-report">
+          <div class="panel">
+            <div class="kpi-grid" id="report-kpis"></div>
+            <div id="report-body" class="empty">Generate an AI summary from the sidebar to view the Cyber Intelligence Report.</div>
+          </div>
+        </section>
+        <section class="page hidden" id="page-charts"></section>
+        <section class="page hidden" id="page-risk"></section>
+        <section class="page hidden" id="page-forensic"></section>
+        <section class="page hidden" id="page-entities"></section>
+        <section class="page hidden" id="page-ml"></section>
+      </main>
+    </div>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

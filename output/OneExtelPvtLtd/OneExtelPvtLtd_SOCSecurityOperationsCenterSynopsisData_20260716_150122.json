@@ -1,0 +1,79 @@
+{
+  "LAPTOP-RV3HARNB": {
+    "key_findings": "A large volume of critical alerts (level 15\u201116) were generated from this host within a short time window.  The most frequent events are repetitive drops of executable files into the Windows system/root directory (MITRE T1570 \u2013 Lateral Movement) and into locations commonly used by malware (MITRE T1105 \u2013 Command & Control).  Several user\u2011account\u2011modification alerts (MITRE T1098 \u2013 Persistence) and a pair of scripting\u2011file\u2011creation alerts in Temp/User folders (MITRE T1059/T1105 \u2013 Execution/Command\u2011Control) were also observed.  The pattern suggests a post\u2011compromise activity phase where malicious binaries are being planted and persistence mechanisms are being established.",
+    "alerts_summary": {
+      "Executable dropped in Windows root folder": {
+        "count": 124,
+        "mitre_id": [
+          "T1570"
+        ],
+        "tactic": [
+          "Lateral Movement"
+        ]
+      },
+      "Executable file dropped in folder commonly used by malware": {
+        "count": 42,
+        "mitre_id": [
+          "T1105"
+        ],
+        "tactic": [
+          "Command and Control"
+        ]
+      },
+      "User account changed": {
+        "count": 6,
+        "mitre_id": [
+          "T1098"
+        ],
+        "tactic": [
+          "Persistence"
+        ]
+      },
+      "Scripting file created under Windows Temp or User folder": {
+        "count": 2,
+        "mitre_id": [
+          "T1059",
+          "T1105"
+        ],
+        "tactic": [
+          "Execution",
+          "Command and Control"
+        ]
+      }
+    },
+    "recommendation": [
+      "Isolate the endpoint immediately to prevent further lateral movement.",
+      "Collect full forensic artifacts (memory dump, disk image, registry hives, scheduled tasks, services, startup items).",
+      "Identify the dropped binaries \u2013 calculate hashes, submit to a sandbox/virus\u2011total, and search for known malicious signatures.",
+      "Review the user\u2011account\u2011change events: determine which accounts were modified, revert unauthorized changes, and enforce strong passwords / MFA.",
+      "Search for persistence mechanisms (services, registry Run keys, scheduled tasks) linked to the newly created scripts and executables and remove them.",
+      "Block outbound traffic to any C2 domains or IPs associated with the T1105 activity using network\u2011level controls.",
+      "Patch the operating system and any vulnerable applications that could have been leveraged to drop the files.",
+      "Perform a full credential rotation for the affected accounts and monitor for any further authentication anomalies.",
+      "After remediation, re\u2011image the system or conduct a clean reinstall to guarantee removal of any hidden components."
+    ],
+    "risk_score": "High"
+  },
+  "Preethi": {
+    "key_findings": "Two critical alerts (level 15) indicate user\u2011account changes on this host. No executable\u2011drop events were observed, but the presence of unauthorized account modifications suggests an attempt to establish persistence or privilege escalation.",
+    "alerts_summary": {
+      "User account changed": {
+        "count": 2,
+        "mitre_id": [
+          "T1098"
+        ],
+        "tactic": [
+          "Persistence"
+        ]
+      }
+    },
+    "recommendation": [
+      "Verify the legitimacy of the account changes \u2013 compare against change\u2011management logs and user activity.",
+      "If the modifications are unauthorized, revert them and enforce password resets for the affected accounts.",
+      "Enable multi\u2011factor authentication (MFA) on all privileged accounts.",
+      "Audit the host for any additional malicious artifacts (e.g., new services, scheduled tasks) that may have been created in conjunction with the account changes.",
+      "Update endpoint detection rules to flag future account\u2011modification events on this host."
+    ],
+    "risk_score": "Medium"
+  }
+}

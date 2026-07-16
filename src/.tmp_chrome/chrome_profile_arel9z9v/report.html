@@ -1,0 +1,577 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Cyber Intelligence Report</title>
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 40px; }
+  h1,h2,h3 { color: #0b3954; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 12px; }
+  th, td { border: 1px solid #cbd5e1; padding: 6px 8px; text-align: left; }
+  th { background: #e2e8f0; }
+  .header { display:flex; justify-content:space-between; align-items:center; margin-bottom: 24px; border-bottom: 2px solid #0b3954; padding-bottom: 12px; }
+</style></head>
+<body>
+  <div class="header"><div><img src="data:image/png;base64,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37lzZ9bhw4dHnj59+kVTU5NxcnIy4qCl0Wg1s2bNOtFTWZGRkVNNTEze+hhlwOPxiGStr6+H+p2P7OOG98zNzTPhtUAgUJ43b15RdHT0sDfzL1y4cOe6deuc8vLyvvb29s7ppLt54cKF4adOnVqOlmY0wG3evPm1ZAQCQTR58uRTJBIJblYrYjAYVba2tlf8/PxWOTs733348CELj8fz4KwVErJx48bFWlpade3t7USBQKBkYWGRPWzYsDNwvHdycjoXFBS0kkajtX399dd/KCkpleBwOB6DwShydXVNmjx5MlxgIhIIBIowHwzGpFAo8pBa+E8xWVlZY83MzB57enpGTZgwIdnY2PiZra3t7YaGBnVzc/MnRCKxlcVi3adQKGwGg1Hu7Ox8NjAwcCWVSuXhcDgOhULhaGlpFY0bN+5YQECAv56eXo2JickdqNSbmJhkubm5HdPT06uwsrJKt7W1vdvW1kaHbXFycroE22JtbX2by+UqEInEFnd39xg404TPnZ2dzzc3N2vC9jg4ONzQ19cvgkO2hYXFQ0dHx2ujR4/+e9iwYRfgMEskEmscHR2vBAYGLrGyssofP378KSwWy4VRwUZGRo+/+eabOGdn57+htJPRzuPxyFgslgDrGj169CUajfba6n1IP5PJrBwyZMiduXPnRgkEAjEej+c7OTnBwMdnxsbGT2Gd9vb22erq6k86OjokTCYz39raOlNRUbENvlcbG5s71tbWWZCZbW1tLwmFQjGVSq0aNWrUhQ0bNiyztLQsYLPZysrKymzYP46Ojrc6GZupr69fYGdnl2pgYPCCy+UyYDtHjRqVApkffqQsFivTycnprf/36pWnob6+nubu7l4qWyhrZ2eXFBMT89bUfQAD6Am98jQIBAKaq6trYmVlpQGLxcpatmzZzoGeHUBvMOBLHUC/YuAPegfQrxhguAH0HwAA/wftO0vDth0ftAAAAABJRU5ErkJggg==" style="height:48px;" /></div><div><strong>Cyber Intelligence Report</strong><br>OneExtel Pvt. Ltd.</div></div>
+  <h1>Executive Summary – Last 7 Day(s) Threat Landscape</h1>
+<p><strong>Operation:</strong> SOC – Endpoint Detection &amp; Response (EDR)<br />
+<strong>Total Events (7 days):</strong> 17 822<br />
+<strong>Queries Executed:</strong> 🚨Critical – Security Events, 🚨High – Security Events  </p>
+<hr />
+<h3>1. Overview</h3>
+<p>During the past week the EDR platform generated a high volume of alerts, with <strong>≈ 22 %</strong> (≈ 4 000) flagged at <strong>Critical</strong> severity. The data set is dominated by repetitive <strong>“User account changed” (T1098 – Persistence)</strong> and <strong>file‑creation/drop</strong> events targeting Windows temporary, user, and root directories. Two internal IP ranges (192.168.1.0/24 and 192.168.23.0/24) account for 100 % of the critical alerts, indicating focused activity on a small subset of endpoints.</p>
+<hr />
+<h3>2. Key Findings</h3>
+<table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Evidence (sample)</th>
+<th>MITRE Tactic/Technique</th>
+<th>Likely Impact</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Credential manipulation</strong></td>
+<td>Multiple alerts “User account changed” on <strong>LAPTOP‑RV3HARNB</strong> (192.168.1.9) and <strong>Preethi</strong> (192.168.23.50)</td>
+<td>T1098 – Persistence</td>
+<td>Creation of privileged/privileged accounts – gateway for lateral movement</td>
+</tr>
+<tr>
+<td><strong>Malware staging</strong></td>
+<td>“Executable file dropped in Windows root folder” &amp; “Executable file dropped in folder commonly used by malware”</td>
+<td>T1570 (Lateral Movement) &amp; T1105 (Command &amp; Control)</td>
+<td>Dropped binaries can serve as C2 agents or ransomware loaders</td>
+</tr>
+<tr>
+<td><strong>Script‑based execution</strong></td>
+<td>“Scripting file created under Windows Temp or User folder”</td>
+<td>T1059 (Execution) &amp; T1105 (C2)</td>
+<td>PowerShell/JS scripts often used for file‑less or downloader payloads</td>
+</tr>
+<tr>
+<td><strong>Potential brute‑force activity</strong> (not directly visible in sample but implied by high‑frequency account changes)</td>
+<td>Sudden burst of account‑change events within seconds</td>
+<td>–</td>
+<td>Could be automated credential‑spraying attempts; warrants password‑spray log review</td>
+</tr>
+<tr>
+<td><strong>Concentrated host activity</strong></td>
+<td>&gt; 30 critical alerts on a single host (192.168.1.9) within a 5‑minute window</td>
+<td>–</td>
+<td>High probability of an active compromise or malware infection in progress</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>critical severity level</strong> (15‑16) indicates that the EDR rule set treats these behaviors as <strong>high‑confidence indicators of compromise (IOCs)</strong>. The temporal clustering (09:14‑09:17 UTC) suggests automated tooling rather than isolated user actions.</p>
+<hr />
+<h3>3. Risk Assessment</h3>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Probability</th>
+<th>Impact</th>
+<th>Overall Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Active malware infection on <strong>LAPTOP‑RV3HARNB</strong></td>
+<td>High</td>
+<td>Data exfiltration, lateral spread</td>
+<td><strong>Critical</strong></td>
+</tr>
+<tr>
+<td>Persistence accounts created on <strong>Preethi</strong> workstation</td>
+<td>Medium‑High</td>
+<td>Credential reuse across domain</td>
+<td><strong>High</strong></td>
+</tr>
+<tr>
+<td>Unchecked brute‑force / password‑spray attempts</td>
+<td>Medium</td>
+<td>Possible credential compromise</td>
+<td><strong>High</strong></td>
+</tr>
+<tr>
+<td>Undetected C2 channel via T1105 (data staging)</td>
+<td>Medium</td>
+<td>Long‑term espionage</td>
+<td><strong>Medium‑High</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>4. Recommended Immediate Actions</h3>
+<ol>
+<li><strong>Isolate</strong> 192.168.1.9 and 192.168.23.50 from the corporate LAN.  </li>
+<li><strong>Conduct a forensic snapshot</strong> (disk image, volatile memory) and run full <strong>malware scans</strong> with behavioral detection enabled.  </li>
+<li><strong>Review account‑change logs</strong> in Active Directory / Azure AD – revert unauthorized changes, enforce <strong>password resets</strong>, and enable <strong>MFA</strong> for all privileged accounts.  </li>
+<li><strong>Correlate firewall / proxy logs</strong> for outbound traffic to known C2 domains or anomalous ports (T1105).  </li>
+<li><strong>Deploy a focused hunt</strong> for T1059, T1098, T1105 artifacts across the endpoint fleet using YARA rules and query‑based detection (e.g., PowerShell launch strings, dropped executables in <code>%SystemRoot%</code>).  </li>
+</ol>
+<hr />
+<h3>5. Strategic Next Steps</h3>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Timeline</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Augment alert tuning – suppress false‑positive duplicates while preserving critical IOCs</td>
+<td>48 h</td>
+<td>SOC Tier 2</td>
+</tr>
+<tr>
+<td>Implement <strong>account lockout</strong> thresholds and monitor for failed login spikes</td>
+<td>5 d</td>
+<td>IAM Team</td>
+</tr>
+<tr>
+<td>Deploy <strong>Extended Detection and Response (XDR)</strong> telemetry for network‑level visibility of C2 traffic</td>
+<td>2 wks</td>
+<td>Cloud Security</td>
+</tr>
+<tr>
+<td>Conduct <strong>phishing awareness</strong> and credential‑hygiene training for affected users (Preethi, laptop owner)</td>
+<td>1 wk</td>
+<td>Security Awareness</td>
+</tr>
+<tr>
+<td>Schedule <strong>post‑incident review</strong> and update <strong>playbooks</strong> for T1098/T1105 scenarios</td>
+<td>1 mo</td>
+<td>Incident Response Lead</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3>6. Closing Remarks</h3>
+<p>The concentration of high‑severity alerts on a handful of endpoints, combined with MITRE‑mapped techniques for persistence, execution, and command‑and‑control, signals <strong>active intrusion activity</strong> that must be contained immediately. Prompt isolation, forensic analysis, and credential remediation will curtail lateral spread and reduce the risk of data breach. Continuous monitoring and refined detection rules are essential to prevent recurrence.  </p>
+<hr />
+<h2>🚨Critical - Security Events</h2>
+<h2>Executive Summary</h2>
+<p>The data paints a classic <strong>multi‑stage compromise</strong> that is heavily centered on one endpoint — <code>192.168.1.9</code> (<em>LAPTOP‑RV3HARNB</em>).  Over <strong>7 k</strong> high‑severity alerts stem from this host alone, covering the full ATT&amp;CK life‑cycle: <strong>Initial Access → Execution → Persistence → Privilege Escalation → Lateral Movement → Defense Evasion → Impact</strong>.  </p>
+<p>A secondary, but still concerning, pattern is the <strong>massive amount of “User account changed” (T1098) events</strong> across dozens of workstations and servers, hinting at credential manipulation or abuse of privileged accounts after the initial foothold.  The handful of <strong>log‑on failures (T1110)</strong> and <strong>suspicious Office‑LNK creations (T1027)</strong> round out the picture of a credential‑spraying/brute‑force campaign that leverages malicious Office documents as the drop vector.</p>
+<blockquote>
+<p><strong>Bottom line:</strong> <em>LAPTOP‑RV3HARNB is almost certainly compromised and is being used as a staging/lateral‑movement host.  The user‑account‑change noise indicates a broader credential‑theft/lateral‑movement campaign that may already have reached other assets.</em></p>
+</blockquote>
+<hr />
+<h2>Detailed Findings</h2>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>MITRE TTP</th>
+<th>Likely Intent</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Scripting files created in Temp/User folder</strong> (3125 events)</td>
+<td>T1059 (Command‑Line/Script)</td>
+<td>File‑less or staged execution of malicious scripts</td>
+<td>Temp folders are a common “write‑and‑run” location to evade AV.</td>
+</tr>
+<tr>
+<td><strong>Executable dropped in Windows root folder</strong> (1704)</td>
+<td>T1570 (Lateral Movement – <code>executable</code> in system root)</td>
+<td>Persistence &amp; laterally shared payload</td>
+<td>Root‑folder binaries are often auto‑run via scheduled tasks or services.</td>
+</tr>
+<tr>
+<td><strong>Executable dropped in “common malware folder”</strong> (1411)</td>
+<td>T1105 (C2 – Remote File Transfer)</td>
+<td>Staged payload ready for download/execution</td>
+<td>Shows active C2 data exfiltration or payload staging.</td>
+</tr>
+<tr>
+<td><strong>File deletions</strong> (374 + 15 + 10)</td>
+<td>T1070.004 (Delete Artifact), T1485 (Impact)</td>
+<td>Clean up evidence &amp; sabotage</td>
+<td>Deleting logs or payloads is classic anti‑forensics.</td>
+</tr>
+<tr>
+<td><strong>User account changed</strong> (multiple hosts, total &gt; 2 k)</td>
+<td>T1098 (Account Manipulation)</td>
+<td>Create new privileged local accounts or modify existing ones</td>
+<td>Enables persistence, privilege escalation, and lateral movement.</td>
+</tr>
+<tr>
+<td><strong>Suspicious Office‑LNK creations</strong> (8 + 4 + 4)</td>
+<td>T1027 (Obfuscated/Stored Files)</td>
+<td>LNK‑based “Office Dropper” (Excel → .lnk)</td>
+<td>Often used to bypass macro restrictions and launch payloads.</td>
+</tr>
+<tr>
+<td><strong>Multiple Windows logon failures</strong> (40)</td>
+<td>T1110 (Brute Force)</td>
+<td>Credential‑spraying attempt</td>
+<td>May be the initial credential acquisition step.</td>
+</tr>
+<tr>
+<td><strong>Successful system user log‑on</strong> (48) – from <code>DashBoardDEV2</code></td>
+<td>T1078 (Valid Accounts)</td>
+<td>Legitimate credential use after compromise</td>
+<td>Shows attacker has already obtained valid credentials.</td>
+</tr>
+</tbody>
+</table>
+<h3>Core Attack Flow (as inferred)</h3>
+<ol>
+<li><strong>Initial Access</strong> – Likely a malicious Office document (Excel) that creates LNK shortcuts (T1027) which point to a script/payload in <code>%TEMP%</code> or <code>%USERPROFILE%</code>.</li>
+<li><strong>Execution &amp; Staging</strong> – Scripts execute (T1059) and drop executables to <code>%WINDIR%</code> and a known “malware‑folder” (T1570/T1105).  </li>
+<li><strong>Persistence &amp; Privilege Escalation</strong> – New local accounts are created/modified (T1098) and may be added to privileged groups.  </li>
+<li><strong>Lateral Movement</strong> – Executable in the system root is a ready‑to‑run payload for moving laterally across the subnet.  </li>
+<li><strong>Defense Evasion</strong> – Deleting files/logs (T1070.004) and using legitimate Office processes to hide activity (T1027).  </li>
+<li><strong>Impact / Data Exfil</strong> – File deletions (T1485) could be sabotage or cover‑up; high‑volume file transfers indicate exfil (T1105).</li>
+</ol>
+<hr />
+<h2>Immediate Remediation Steps (30‑60 min)</h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Owner</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Isolate <code>192.168.1.9</code> from the network</strong> (quarantine VLAN, disable NIC)</td>
+<td>Network/Endpoint team</td>
+<td>Stops further lateral spread and C2.</td>
+</tr>
+<tr>
+<td><strong>Collect volatile memory, disk image, and full Windows event logs</strong> from the host</td>
+<td>DFIR team</td>
+<td>Preserve forensic evidence (process tree, loaded modules, network sockets).</td>
+</tr>
+<tr>
+<td><strong>Force password reset for all local and domain accounts that show <code>User account changed</code> events</strong> (especially admin accounts)</td>
+<td>IAM/AD admin</td>
+<td>Revokes any newly created or compromised credentials (T1098).</td>
+</tr>
+<tr>
+<td><strong>Disable or delete any newly created local accounts</strong> (check <code>net user</code>, <code>Get-LocalUser</code>)</td>
+<td>Endpoint admin</td>
+<td>Eliminates persistence mechanisms.</td>
+</tr>
+<tr>
+<td><strong>Run a full AV/EDR scan with a known‑good baseline and compare file hashes against the whitelist</strong></td>
+<td>Endpoint security</td>
+<td>Identify and quarantine the dropped executables and scripts.</td>
+</tr>
+<tr>
+<td><strong>Block outbound traffic to known C2 IPs/ports (if IOC list available) or apply a temporary “deny all except approved” egress rule</strong></td>
+<td>Network security</td>
+<td>Cuts off data exfiltration (T1105).</td>
+</tr>
+<tr>
+<td><strong>Review and purge the suspicious LNK files from Office Recent folders; disable automatic LNK execution via group policy</strong></td>
+<td>Endpoint admin</td>
+<td>Stops the Office‑LNK technique from re‑triggering.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>Mid‑Term Hardening (Next 24‑48 h)</h2>
+<ol>
+<li><strong>Credential Hygiene</strong></li>
+<li>Enforce <strong>least‑privilege</strong> and remove unnecessary admin rights.</li>
+<li>Deploy <strong>Pass‑the‑Hash/Pass‑the‑Ticket detection</strong> and enable <strong>Windows Credential Guard</strong>.</li>
+<li>
+<p>Implement <strong>MFA</strong> for all privileged accounts.</p>
+</li>
+<li>
+<p><strong>Endpoint Detection &amp; Response</strong></p>
+</li>
+<li>Deploy <strong>behavioral EDR</strong> rules for:<ul>
+<li>Scripts writing to <code>%TEMP%</code>/<code>%APPDATA%</code> and executing (<code>CreateProcess</code> from Office binaries).</li>
+<li>Executable drops to system root (<code>C:\Windows\system32\*</code>) and atypical directories.</li>
+<li>Account‑creation events (<code>net user</code>, <code>Add-LocalGroupMember</code>).</li>
+</ul>
+</li>
+<li>
+<p>Tune alerts for <strong>T1059/T1027/T1098</strong> to reduce noise and surface true positives.</p>
+</li>
+<li>
+<p><strong>Logging &amp; Monitoring</strong></p>
+</li>
+<li>Ensure <strong>Windows PowerShell logging</strong> (<code>ModuleLogging</code>, <code>ScriptBlockLogging</code>) and <strong>Office macro logging</strong> are enabled.</li>
+<li>Centralize <strong>Sysmon</strong> events (process creation, file creation timestamps, network connections) into SIEM.</li>
+<li>
+<p>Correlate <strong>logon failures (T1110)</strong> with subsequent successful logons from the same source.</p>
+</li>
+<li>
+<p><strong>Network Segmentation</strong></p>
+</li>
+<li>Harden the <strong>192.168.1.0/24</strong> subnet: enforce firewall rules that block SMB/RDP/Lateral movement ports between workstations unless explicitly needed.</li>
+<li>
+<p>Deploy <strong>micro‑segmentation</strong> for critical servers (e.g., domain controllers, file servers).</p>
+</li>
+<li>
+<p><strong>Application Control</strong></p>
+</li>
+<li>Implement <strong>AppLocker / Windows Defender Application Control</strong> whitelisting for executables in <code>%WINDIR%</code> and user‑writable locations.</li>
+<li>
+<p>Disallow execution of LNK files from Office “Recent” folders via Group Policy (<code>User Configuration → Administrative Templates → Windows Components → File Explorer → Turn off Windows’ “Open file - Security warning”</code>).</p>
+</li>
+<li>
+<p><strong>User Awareness</strong></p>
+</li>
+<li>Conduct rapid <strong>phishing awareness</strong> briefing focused on malicious Office attachments and “trusted” LNK shortcuts.</li>
+<li>Encourage <strong>report‑first</strong> policy for unexpected Office files, especially from unknown senders.</li>
+</ol>
+<hr />
+<h2>Long‑Term Recommendations</h2>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Threat Hunting</strong></td>
+<td>Run weekly hunts for <code>T1059</code> scripts residing in <code>Temp</code>, <code>AppData</code>, or <code>Recent</code> and for anomalous <code>net user</code> / <code>net localgroup</code> changes.</td>
+</tr>
+<tr>
+<td><strong>Threat Intel Integration</strong></td>
+<td>Feed observed file hashes (executables, LNK payloads) and C2 IPs into threat‑intel platforms (STIX/TAXII) for community sharing and automated blocking.</td>
+</tr>
+<tr>
+<td><strong>Patch Management</strong></td>
+<td>Verify all Windows machines are patched for the latest Office and Windows kernel vulnerabilities that could be abused for Office‑LNK execution.</td>
+</tr>
+<tr>
+<td><strong>Zero Trust Controls</strong></td>
+<td>Adopt <strong>Conditional Access</strong> policies that require device health checks before allowing access to critical resources.</td>
+</tr>
+<tr>
+<td><strong>Incident Playbooks</strong></td>
+<td>Formalize a “Malicious Office LNK/Script” playbook that automates containment (host isolation), credential rotation, and evidence collection.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>TL;DR Action List</h2>
+<ol>
+<li><strong>Quarantine</strong> <code>192.168.1.9</code>; collect forensic evidence.  </li>
+<li><strong>Reset / disable</strong> all accounts flagged by “User account changed”.  </li>
+<li><strong>Block</strong> outbound C2 and enforce strict egress filtering.  </li>
+<li><strong>Run</strong> full anti‑malware/EDR scans; delete/ quarantine dropped executables and LNK files.  </li>
+<li><strong>Enable</strong> PowerShell, Sysmon, and Office macro logging; update detection rules for T1059, T1027, T1098, T1110.  </li>
+<li><strong>Apply</strong> network segmentation, AppLocker whitelisting, and MFA.  </li>
+</ol>
+<p>Executing the above will contain the current incident, eradicate the foothold, and raise the organization’s resilience against the same ATT&amp;CK techniques in the future.</p>
+<h2>🚨High - Security Events</h2>
+<p><strong>🚨 High‑Severity Security Events – Executive Summary</strong><br />
+The bulk of the alerts (≈ 9 k events) originate from a single endpoint <strong>192.168.1.9 – LAPTOP‑RV3HARNB</strong> and revolve around:</p>
+<table>
+<thead>
+<tr>
+<th>Tactic / MITRE ID</th>
+<th>Event type (top 5)</th>
+<th>Approx. count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Discovery – T1083</strong> (file‑system enumeration)</td>
+<td>“File modification detected …”</td>
+<td>7 011</td>
+</tr>
+<tr>
+<td><strong>Command &amp; Control – T1105</strong> (exfil/transfer)</td>
+<td>“File added by user …”</td>
+<td>798</td>
+</tr>
+<tr>
+<td><strong>Privilege Escalation / Defense Evasion – T1055</strong> (process injection)</td>
+<td>“Explorer process accessed by …”</td>
+<td>726 + multiple sub‑events</td>
+</tr>
+<tr>
+<td><strong>Execution – T1059.001</strong> (PowerShell)</td>
+<td>“Binary loaded PowerShell automation library”</td>
+<td>119</td>
+</tr>
+<tr>
+<td><strong>Persistence / Priv‑Esc – T1546.011 / T1546.008</strong> (AppCompat DB, WerFault sideload)</td>
+<td>51 + 3</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Bottom line:</strong> A classic “Living‑off‑the‑Land” (LoL) campaign is trying to enumerate the filesystem, stage files for exfiltration, and gain elevated execution via repeated <strong>Explorer → suspicious binary process‑injection</strong>. The same host also shows attempts to abuse Windows installers (VC_redist), McAfee WebAdvisor, Lenovo Vantage, and even the Windows Error Reporting service (WerFault) for DLL sideloading.</p>
+</blockquote>
+<hr />
+<h2>1. What the data tells us</h2>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Concentration on one endpoint</strong> – &gt; 90 % of events come from 192.168.1.9.</td>
+<td>Likely the <em>initial foothold</em> or a compromised host used as a staging/relay point.</td>
+</tr>
+<tr>
+<td><strong>File‑modification / addition alerts</strong> flagged as <em>Discovery</em> (T1083) and <em>C2</em> (T1105).</td>
+<td>Attackers are enumerating directories then writing payloads that will later be pulled out (or pulled in).</td>
+</tr>
+<tr>
+<td><strong>Repeated Explorer process injection</strong> (T1055) from many unrelated binaries (VS Code, McAfee, Lenovo, MongoDBCompass, Webex, PowerAutomateDesktop, etc.).</td>
+<td>Indicates <strong>process‑hollowing / reflective DLL injection</strong> to run malicious code under the trusted Explorer context – a common evasion &amp; privilege‑escalation technique.</td>
+</tr>
+<tr>
+<td><strong>PowerShell automation library loaded</strong> (T1059.001).</td>
+<td>PowerShell is being used as the execution engine, often in an <em>unmanaged</em> (no‑profile) mode to bypass script‑blocking policies.</td>
+</tr>
+<tr>
+<td><strong>AppCompat DB launch &amp; WerFault DLL sideload</strong> (T1546.011/008).</td>
+<td>Persistence mechanisms that survive reboots; DLL sideloading via trusted Windows binaries is a classic privilege‑escalation path.</td>
+</tr>
+<tr>
+<td><strong>Low‑volume events from other IPs</strong> (192.168.23.50, 10.130.125.129, 10.36.125.129).</td>
+<td>May be lateral movement attempts or other compromised workstations echoing the same rule set.</td>
+</tr>
+</tbody>
+</table>
+<h3>Likely Attack Stage</h3>
+<ol>
+<li><strong>Initial Access</strong> – Possibly via a user‑executed malicious VS Code extension, compromised download, or credential‑theft.</li>
+<li><strong>Establish Persistence</strong> – AppCompat database, WerFault DLL sideload, scheduled tasks (not shown but likely).</li>
+<li><strong>Privilege Escalation &amp; Defense Evasion</strong> – Process injection into Explorer using a wide range of legitimate binaries (Living‑off‑the‑Land Binaries, “LOLBins”).</li>
+<li><strong>Discovery</strong> – File‑system enumeration (T1083) to locate valuable data.</li>
+<li><strong>Command &amp; Control</strong> – Files staged/added (T1105) for later exfiltration; possible use of the same binaries to tunnel data.</li>
+<li><strong>Execution</strong> – PowerShell automation libraries for further payload delivery.</li>
+</ol>
+<hr />
+<h2>2. Immediate (short‑term) remediation steps</h2>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Owner</th>
+<th>Rationale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Isolate/L1 quarantine the host 192.168.1.9</strong></td>
+<td>Network / Endpoint team</td>
+<td>Stops any ongoing C2 or lateral spread.</td>
+</tr>
+<tr>
+<td><strong>Collect volatile memory, full disk image, and Windows Event Logs (Sysmon, PowerShell, Security)</strong></td>
+<td>Incident Response (IR)</td>
+<td>Provides forensic artefacts (injected payloads, signed‑module hashes, PowerShell transcript).</td>
+</tr>
+<tr>
+<td><strong>Terminate suspicious processes</strong> (Explorer + child that originated the injection, PowerShell instances without a signed script, McAfee/WebAdvisor services if not required)</td>
+<td>Endpoint/IR</td>
+<td>Cuts the active execution chain.</td>
+</tr>
+<tr>
+<td><strong>Force a full AV/EDR scan on the host after reboot in safe mode</strong></td>
+<td>Endpoint security</td>
+<td>Detects known malicious binaries or altered system files.</td>
+</tr>
+<tr>
+<td><strong>Revoke and reset credentials of the user(s) logged on to the host</strong> (e.g., <code>vr200</code>)</td>
+<td>IAM / AD admin</td>
+<td>Prevents credential reuse after privilege escalation.</td>
+</tr>
+<tr>
+<td><strong>Block outbound traffic to unknown external IPs/ports</strong> (especially high‑volume data exfil patterns)</td>
+<td>Firewall</td>
+<td>Reduces risk of data leakage while investigation continues.</td>
+</tr>
+<tr>
+<td><strong>Disable unnecessary auto‑run entries (AppCompat DB, WerFault) and remove any unknown scheduled tasks</strong></td>
+<td>System admin</td>
+<td>Removes persistence footholds.</td>
+</tr>
+<tr>
+<td><strong>Apply latest patches to all listed binaries</strong> (McAfee, Lenovo Vantage, MongoDB Compass, Webex, PowerAutomateDesktop, VS Code)</td>
+<td>Patch management</td>
+<td>Many LoLBins have been hardened in recent releases.</td>
+</tr>
+<tr>
+<td><strong>Enforce PowerShell Constrained Language Mode + ScriptBlockLogging + Transcription</strong></td>
+<td>Security policy</td>
+<td>Improves visibility on any future PS abuse.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Longer‑term hardening &amp; detection improvements</h2>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Implementation notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Application Control (WDAC / AppLocker)</strong></td>
+<td>Whitelist only approved executables. Block unsigned DLL loads into Explorer and block execution from user‑profile <code>\AppData\Local\Temp\{GUID}\.be\</code> paths observed in injection attempts.</td>
+</tr>
+<tr>
+<td><strong>Endpoint Detection &amp; Response (EDR) rule tuning</strong></td>
+<td>– Add a rule for <strong>Process Injection into Explorer</strong> with a low‑severity score but trigger an alert if &gt; 5 distinct parent binaries within 5 min.<br>– Correlate <strong>File‑add/mod events</strong> with <strong>PowerShell execution</strong> to surface staged C2 payloads.</td>
+</tr>
+<tr>
+<td><strong>Network Traffic Monitoring</strong></td>
+<td>Deploy DNS‑request and TLS‑SNI inspection for outbound connections to unknown domains. Flag large file‑transfer patterns (T1105) from internal hosts to external IPs.</td>
+</tr>
+<tr>
+<td><strong>Least‑Privilege Enforcement</strong></td>
+<td>Ensure standard users cannot install software to <code>C:\Program Files</code> or <code>C:\Windows\Temp</code>. Use Group Policy to limit <code>Write</code> permissions on <code>C:\Windows\System32</code> and <code>AppData\Local\Temp</code>.</td>
+</tr>
+<tr>
+<td><strong>Secure Configuration of Third‑party tools</strong> (McAfee WebAdvisor, Lenovo Vantage, MongoDB Compass, Webex)</td>
+<td>Verify they run under service accounts with limited rights; disable unnecessary features (e.g., auto‑update that writes to temp directories).</td>
+</tr>
+<tr>
+<td><strong>Security Awareness</strong></td>
+<td>Conduct a targeted phishing/LOLBins awareness session for the affected user group (e.g., developers using VS Code). Emphasize checking extensions and avoiding execution of unknown scripts.</td>
+</tr>
+<tr>
+<td><strong>Periodic Red‑Team / Purple‑Team exercises</strong></td>
+<td>Simulate the same T1055 injection chain to validate detection and response capabilities.</td>
+</tr>
+<tr>
+<td><strong>Log Retention &amp; Centralization</strong></td>
+<td>Ensure Sysmon, PowerShell, and Windows Defender ATP logs are forwarded to a SIEM for 90‑day retention, enabling hunting for “Explorer→<binary> injection” patterns.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>4. Suggested investigation checklist for the compromised host</h2>
+<ol>
+<li><strong>Sysmon Event ID 10/13</strong> – Identify the exact parent‑child relationship for each Explorer injection (PID, command line, hash).  </li>
+<li><strong>PowerShell Module Load (Event ID 4104)</strong> – Dump scripts/commands executed; check for <code>-EncodedCommand</code>, <code>IEX</code>, or remote download (<code>Invoke-WebRequest</code>, <code>Invoke-Expression</code>).  </li>
+<li><strong>File system timestamps</strong> – Locate the files flagged as “added/modified” (paths hidden in the aggregation). Verify hashes against known good baselines.  </li>
+<li><strong>Network connections</strong> – Extract <code>netstat -ano</code> at the time of alerts; look for outbound connections on uncommon ports or to IPs not in the corporate allow‑list.  </li>
+<li><strong>Credential artefacts</strong> – Dump LSASS (if permissible) to see if <code>mimikatz</code>‑style acquisition was performed.  </li>
+<li><strong>Persistence artefacts</strong> – Search registry <code>Run</code>, <code>RunOnce</code>, Scheduled Tasks, Service binaries, AppCompat LocalDB entries.  </li>
+</ol>
+<hr />
+<h3>Bottom‑line recommendation</h3>
+<blockquote>
+<p><strong>Isolate the host immediately</strong>, collect full forensic artefacts, and validate that the observed process‑injection chain is not part of a legitimate internal automation (unlikely given the diversity of binaries). Treat this as a <strong>high‑severity, multi‑stage intrusion</strong> (initial foothold → privilege escalation → C2 staging). Apply the short‑term containment steps, then proceed with the longer‑term hardening program to eradicate the attacker’s foothold and prevent recurrence.  </p>
+</blockquote>
+<p>Feel free to reach out for a deeper dive into any specific event (e.g., the WerFault DLL sideload or the VS Code injection chain).</p>
+</body></html>

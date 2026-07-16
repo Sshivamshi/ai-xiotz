@@ -1,0 +1,44 @@
+{
+  "OL03LTL-GNR0085.onextel.com": {
+    "key_findings": "- 2 memory exhaustion alerts (Level 16, T1499 \u2013 Impact)\n- 1 possible kernel\u2011level rootkit alert (Level 16, T1014 \u2013 Defense Evasion)",
+    "alerts_summary": "The host reported three critical alerts within a few minutes on 2026\u201102\u201121. Two alerts indicate the system is running out of memory, posing an availability risk (MITRE T1499). The third alert flags a possible kernel\u2011level rootkit, a serious defense\u2011evasion technique (MITRE T1014). The combination suggests both resource exhaustion and potential compromise of the kernel.",
+    "recommendation": "Immediately examine memory usage to identify runaway processes; consider restarting or scaling resources. Conduct a full rootkit scan (e.g., using rootkit\u2011hunter or chkrootkit) and verify kernel integrity. Review recent changes or deployments that could have introduced the memory pressure, and isolate the host from the network until the rootkit suspicion is cleared.",
+    "risk_score": "High"
+  },
+  "OL03LTW-GNR0212": {
+    "key_findings": "- 1 critical event batch (Level 16) indicating multiple system issues",
+    "alerts_summary": "On 2026\u201102\u201120 the host generated a single alert labeled \u201cMultiple System critical events\u201d with a high severity level. The lack of specific details makes it a generic but serious indicator of system instability.",
+    "recommendation": "Gather additional logs (system, application, and security) from the host to determine the underlying causes of the multiple critical events. Prioritize checking for hardware failures, OS crashes, or recent patches. Mitigate by applying needed fixes and, if instability persists, consider restoring from a known\u2011good backup.",
+    "risk_score": "Medium"
+  },
+  "OL03LTW-GNR0106": {
+    "key_findings": "- 1 user account change alert (Level 15, T1098 \u2013 Persistence)",
+    "alerts_summary": "A single alert on 2026\u201102\u201120 reported that a user account was changed. This falls under the Persistence tactic (MITRE T1098) and may indicate an attacker modifying privileges or creating a backdoor account.",
+    "recommendation": "Audit the account change: identify which account was altered, what attributes were modified, and who performed the action. If the change is unauthorized, revert the account to its prior state, enforce strong password policies, and enable MFA. Log the event for future forensic analysis.",
+    "risk_score": "Medium"
+  },
+  "OL04LTL-GNR0465.onextel.com.onextel.com": {
+    "key_findings": "- 1 possible kernel\u2011level rootkit alert (Level 16, T1014 \u2013 Defense Evasion)",
+    "alerts_summary": "The host generated a critical alert on 2026\u201102\u201120 indicating a possible kernel\u2011level rootkit, a severe defense\u2011evasion technique that can grant attackers full system control.",
+    "recommendation": "Isolate the host from the network immediately. Run specialized rootkit detection tools, verify kernel module signatures, and compare critical system binaries against known good hashes. If compromise is confirmed, rebuild the host from trusted media and rotate all credentials that may have been exposed.",
+    "risk_score": "High"
+  },
+  "OL01LTW-GNR0487": {
+    "key_findings": "- 1 Windows malware detection (Level 15)",
+    "alerts_summary": "A critical alert on 2026\u201102\u201120 flagged Windows malware on the host. No specific malware family was provided, but the severity indicates a potentially dangerous infection.",
+    "recommendation": "Execute a full anti\u2011malware scan with updated signatures. Quarantine any detected files, review startup items and scheduled tasks, and check for persistence mechanisms. If the infection cannot be fully remediated, consider a clean reinstall of the OS.",
+    "risk_score": "High"
+  },
+  "OL01LTW-GNR0189": {
+    "key_findings": "- 1 Windows malware detection (Level 15)",
+    "alerts_summary": "Similar to OL01LTW\u2011GNR0487, this host reported a Windows malware detection on 2026\u201102\u201120. The lack of detail suggests the detection engine identified suspicious activity but did not classify the payload.",
+    "recommendation": "Run an exhaustive malware scan, capture relevant event logs, and isolate the host if suspicious behavior continues. Investigate recent executable downloads or script executions that could have introduced the malware, and patch any exploited vulnerabilities.",
+    "risk_score": "High"
+  },
+  "OL01LTL-GNR0391.onextel.com": {
+    "key_findings": "- 1 possible kernel\u2011level rootkit alert (Level 16, T1014 \u2013 Defense Evasion)",
+    "alerts_summary": "On 2026\u201102\u201120 the host triggered an alert for a possible kernel\u2011level rootkit, indicating a high\u2011severity compromise attempt targeting the operating system core.",
+    "recommendation": "Immediately disconnect the host from the network. Perform kernel integrity verification, compare system files to trusted baselines, and use rootkit detection tools. If compromise is confirmed, rebuild the system from a clean image and enforce stricter change\u2011control policies.",
+    "risk_score": "High"
+  }
+}

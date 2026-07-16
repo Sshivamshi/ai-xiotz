@@ -1,0 +1,63 @@
+{
+  "company_name": "Unishield Security Pvt. Ltd.",
+  "tagline": [
+    "Unified defensive operations for modern enterprises.",
+    "Continuous monitoring, resilience, and response across your digital estate."
+  ],
+  "columns": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Security Operations",
+          "url": "https://example.com/security-operations"
+        },
+        {
+          "label": "Network Operations",
+          "url": "https://example.com/network-operations"
+        },
+        {
+          "label": "Threat Operations",
+          "url": "https://example.com/threat-operations"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About Us",
+          "url": "https://example.com/about"
+        },
+        {
+          "label": "Contact",
+          "url": "https://example.com/contact"
+        }
+      ]
+    },
+    {
+      "title": "Connect",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "label": "Website",
+          "url": "https://example.com"
+        }
+      ]
+    }
+  ],
+  "legal_links": [
+    {
+      "label": "Privacy",
+      "url": "https://example.com/privacy"
+    },
+    {
+      "label": "Terms",
+      "url": "https://example.com/terms"
+    }
+  ],
+  "copyright": "© 2026 Unishield Security. All rights reserved."
+}

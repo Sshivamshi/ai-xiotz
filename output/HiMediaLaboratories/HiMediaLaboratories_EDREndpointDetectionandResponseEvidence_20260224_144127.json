@@ -1,0 +1,646 @@
+[
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "PZ1jjpwBM3cKaLubf9se",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T06:41:25.402Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771915285402
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "sZ1jjpwBM3cKaLubLSAc",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T06:41:25.349Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771915285349
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "zm1OjpwBM3cKaLubW_zN",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T06:19:32.901Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771913972901
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "TGpMjpwBM3cKaLub6G-y",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T06:16:55.183Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771913815183
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "T_IajpwBM3cKaLubX9AC",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:23:36.522Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771910616522
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "eu8YjpwBM3cKaLub0BRh",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:21:55.068Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771910515068
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "aewXjpwBM3cKaLubq0BG",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:20:39.841Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771910439841
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "v-ITjpwBM3cKaLubwurL",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:16:24.314Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771910184314
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "pt8SjpwBM3cKaLubZprj",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:14:46.225Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771910086225
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "j9YOjpwBM3cKaLubrcG6",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T05:09:08.086Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771909748086
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "3JXzjZwBM3cKaLubylGM",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T04:41:15.623Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771908075623
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "WZTzjZwBM3cKaLubk87G",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T04:41:03.554Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771908063554
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "UZTzjZwBM3cKaLubiLID",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T04:41:00.895Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771908060895
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "Q5TzjZwBM3cKaLubaGu7",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T04:40:47.483Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771908047483
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "XZTzjZwBM3cKaLubRR6F",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.112.31",
+        "name": "HQLPTAC035"
+      },
+      "@timestamp": "2026-02-24T04:39:30.658Z",
+      "rule": {
+        "level": 15,
+        "description": "User account enabled or created",
+        "mitre": {
+          "id": [
+            "T1098"
+          ],
+          "tactic": [
+            "Persistence"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771907970658
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "XpTzjZwBM3cKaLubRR6F",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.112.31",
+        "name": "HQLPTAC035"
+      },
+      "@timestamp": "2026-02-24T04:39:30.658Z",
+      "rule": {
+        "level": 15,
+        "description": "User account enabled or created",
+        "mitre": {
+          "id": [
+            "T1098"
+          ],
+          "tactic": [
+            "Persistence"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771907970658
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "X5TzjZwBM3cKaLubRR6F",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.112.31",
+        "name": "HQLPTAC035"
+      },
+      "@timestamp": "2026-02-24T04:39:30.658Z",
+      "rule": {
+        "level": 15,
+        "description": "User account changed",
+        "mitre": {
+          "id": [
+            "T1098"
+          ],
+          "tactic": [
+            "Persistence"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771907970658
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "cGrgjZwBM3cKaLubbEIq",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T04:17:22.146Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771906642146
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.24",
+    "_id": "Khu5jZwBM3cKaLubPGNX",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-24T03:36:53.538Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771904213538
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.23",
+    "_id": "M_nyiJwB2MDkS8Sa_JfW",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-23T05:20:38.167Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771824038167
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.23",
+    "_id": "FPDviJwB2MDkS8Sapf0g",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-23T05:18:46.290Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771823926290
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.23",
+    "_id": "JfDviJwB2MDkS8SaldvK",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-23T05:17:56.911Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771823876911
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.23",
+    "_id": "dZrJiJwB2MDkS8Sa-BLx",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.99.33",
+        "name": "HQ-CT-FS-01"
+      },
+      "@timestamp": "2026-02-23T04:36:28.322Z",
+      "rule": {
+        "level": 15,
+        "description": "Multiple Windows Logon Failures",
+        "mitre": {
+          "id": [
+            "T1110"
+          ],
+          "tactic": [
+            "Credential Access"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771821388322
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  }
+]

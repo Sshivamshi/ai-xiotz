@@ -1,0 +1,230 @@
+[
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "zHY8f5wBn0Y2HG5EUo_A",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.197.46",
+        "name": "OL03LTL-GNR0085.onextel.com"
+      },
+      "@timestamp": "2026-02-21T08:06:22.641Z",
+      "rule": {
+        "level": 16,
+        "description": "System running out of memory. Availability of the system is in risk.",
+        "mitre": {
+          "id": [
+            "T1499"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771661182641
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "uHY8f5wBn0Y2HG5ER4wG",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.197.46",
+        "name": "OL03LTL-GNR0085.onextel.com"
+      },
+      "@timestamp": "2026-02-21T08:06:20.706Z",
+      "rule": {
+        "level": 16,
+        "description": "System running out of memory. Availability of the system is in risk.",
+        "mitre": {
+          "id": [
+            "T1499"
+          ],
+          "tactic": [
+            "Impact"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771661180706
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.21",
+    "_id": "C3Y3f5wBn0Y2HG5Ezj9h",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.197.46",
+        "name": "OL03LTL-GNR0085.onextel.com"
+      },
+      "@timestamp": "2026-02-21T08:01:27.287Z",
+      "rule": {
+        "level": 16,
+        "description": "Possible kernel level rootkit",
+        "mitre": {
+          "id": [
+            "T1014"
+          ],
+          "tactic": [
+            "Defense Evasion"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771660887287
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "hpiBepwBNUFLQAdfCF_z",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "10.30.40.113",
+        "name": "OL03LTW-GNR0212"
+      },
+      "@timestamp": "2026-02-20T10:02:39.688Z",
+      "rule": {
+        "level": 16,
+        "description": "Multiple System critical events"
+      }
+    },
+    "sort": [
+      1771581759688
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "ZUzNeZwBNUFLQAdf6sor",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "192.168.1.112",
+        "name": "OL03LTW-GNR0106"
+      },
+      "@timestamp": "2026-02-20T06:23:14.628Z",
+      "rule": {
+        "level": 15,
+        "description": "User account changed",
+        "mitre": {
+          "id": [
+            "T1098"
+          ],
+          "tactic": [
+            "Persistence"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771568594628
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "LxxgeZwBNUFLQAdfsrEO",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "10.20.0.66",
+        "name": "OL04LTL-GNR0465.onextel.com.onextel.com"
+      },
+      "@timestamp": "2026-02-20T04:37:54.096Z",
+      "rule": {
+        "level": 16,
+        "description": "Possible kernel level rootkit",
+        "mitre": {
+          "id": [
+            "T1014"
+          ],
+          "tactic": [
+            "Defense Evasion"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771562274096
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "UxlWeZwBNUFLQAdfm1Pj",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "10.100.60.227",
+        "name": "OL01LTW-GNR0487"
+      },
+      "@timestamp": "2026-02-20T04:35:01.073Z",
+      "rule": {
+        "level": 15,
+        "description": "Windows malware detected."
+      }
+    },
+    "sort": [
+      1771562101073
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "zxI5eZwBNUFLQAdfeX5c",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "10.100.60.91",
+        "name": "OL01LTW-GNR0189"
+      },
+      "@timestamp": "2026-02-20T04:04:16.126Z",
+      "rule": {
+        "level": 15,
+        "description": "Windows malware detected."
+      }
+    },
+    "sort": [
+      1771560256126
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  },
+  {
+    "_index": "xIoTz-Alerts-4.x-2026.02.20",
+    "_id": "nxI2eZwBNUFLQAdfnhlq",
+    "_score": null,
+    "_source": {
+      "agent": {
+        "ip": "10.100.61.31",
+        "name": "OL01LTL-GNR0391.onextel.com"
+      },
+      "@timestamp": "2026-02-20T04:02:26.877Z",
+      "rule": {
+        "level": 16,
+        "description": "Possible kernel level rootkit",
+        "mitre": {
+          "id": [
+            "T1014"
+          ],
+          "tactic": [
+            "Defense Evasion"
+          ]
+        }
+      }
+    },
+    "sort": [
+      1771560146877
+    ],
+    "_query_name": "🚨Critical - Security Events"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "HMLTally": {
+    "key_findings": "- 10 critical alerts (Level 15) for repeated failed logon attempts.\n- Target user: backupadm, source IP: 192.168.0.106.\n- Logon type 3 (network) across multiple days (Jan\u201124 to Feb\u201117).\n- MITRE technique T1110 (Brute Force) flagged.",
+    "alerts_summary": "The host HMLTally generated a series of critical alerts indicating multiple failed logon attempts for the account backupadm. Each alert shows a network logon (type 3) from the same source IP 192.168.0.106 over a two\u2011week period. The rule description classifies them as brute\u2011force credential access attempts (MITRE T1110). No successful logons for this account were observed in the data.",
+    "recommendation": "Immediately block the source IP 192.168.0.106 at the firewall, enforce account lockout policies, and verify the status of the backupadm account. Review authentication logs for additional failed attempts, enable multi\u2011factor authentication for the account, and consider resetting its password. Monitor for any successful logons and investigate any signs of compromise.",
+    "risk_score": "High"
+  },
+  "HQ-CT-APP01-04": {
+    "key_findings": "- 50+ high\u2011severity alerts (Level 12) for successful RDP logons.\n- Multiple distinct domain accounts (e.g., 1100CL031, 1200HK003, 1190HE012) used.\n- Logins originated from various internal subnets (192.168.2.x, 192.168.23.x, 192.168.22.x, 192.168.4.x).\n- All events marked AUDIT_SUCCESS, indicating possible legitimate access but high lateral\u2011movement potential.",
+    "alerts_summary": "HQ-CT-APP01-04 produced numerous high\u2011severity alerts for successful Remote Desktop Protocol (RDP) logons. Different domain users logged in from a range of internal IPs, with logon type 10 (remote interactive). The events span several days and include both service accounts and regular user accounts. While all events are marked as AUDIT_SUCCESS, the volume and diversity of accounts suggest extensive lateral movement or routine operational use of RDP.",
+    "recommendation": "Review the purpose of each RDP session and ensure they are authorized. Harden RDP by enforcing Network Level Authentication, restricting allowed source IPs, and requiring multi\u2011factor authentication for privileged accounts. Enable detailed session logging, consider implementing a jump\u2011host or just\u2011in\u2011time access model to reduce direct RDP exposure, and regularly audit account usage for anomalies.",
+    "risk_score": "Medium"
+  }
+}
